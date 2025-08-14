@@ -152,8 +152,12 @@ function oldColors(darkMode: boolean): Colors {
     deprecated_primary4: darkMode ? '#376bad70' : '#F6DDE8',
     deprecated_primary5: darkMode ? '#153d6f70' : '#FDEAF1',
 
+    // cp0x
+    cp0x_primary: darkMode ? '#194e9c' : '#FDEAF1',
+
     // color text
     deprecated_primaryText1: darkMode ? '#5090ea' : '#D50066',
+    cp0x_text: darkMode ? '#ffffff' : '#D50066',
 
     // secondary colors
     deprecated_secondary1: darkMode ? '#2172E5' : '#E8006F',
@@ -212,9 +216,11 @@ function oldColorsUpdated(darkMode: boolean): Colors {
     deprecated_primary3: darkMode ? ColorsPalette.blue300 : ColorsPalette.pink200,
     deprecated_primary4: darkMode ? '#376bad70' : '#F6DDE8',
     deprecated_primary5: darkMode ? '#153d6f70' : '#FDEAF1',
+    cp0x_primary: darkMode ? '#194e9c' : '#FDEAF1',
 
     // color text
     deprecated_primaryText1: darkMode ? colorsDark.accentAction : colorsLight.accentAction,
+    cp0x_text: darkMode ? colorsDark.accentAction : colorsLight.accentAction,
 
     // secondary colors
     deprecated_secondary1: darkMode ? colorsDark.accentAction : colorsLight.accentAction,

@@ -16,6 +16,10 @@ const NETWORKS = [
   SupportedChainId.ARBITRUM_ONE,
   SupportedChainId.POLYGON,
   SupportedChainId.OPTIMISM,
+  SupportedChainId.BSC,
+  SupportedChainId.AVALANCHE,
+  SupportedChainId.FANTOM,
+  SupportedChainId.CELO,
 ]
 
 const InternalMenuItem = styled.div`

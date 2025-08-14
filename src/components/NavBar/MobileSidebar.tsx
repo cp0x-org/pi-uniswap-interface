@@ -4,7 +4,6 @@ import { Box } from 'nft/components/Box'
 import { Portal } from 'nft/components/common/Portal'
 import { Column, Row } from 'nft/components/Flex'
 import {
-  BarChartIconMobile,
   BulletIcon,
   CloseIcon,
   DiscordIconMenuMobile,
@@ -174,24 +173,11 @@ export const MobileSideBar = () => {
                   </Icon>
                   Vote in governance
                 </ExtraLinkRow>
-                <ExtraLinkRow href="https://info.uniswap.org/#/" close={toggleOpen}>
-                  <Icon>
-                    <BarChartIconMobile width={24} height={24} />
-                  </Icon>
-                  View token analytics ↗
-                </ExtraLinkRow>
               </Column>
             </Column>
             <Column>
               <Row justifyContent="center" marginBottom="12" flexWrap="wrap">
                 <Row className={styles.bottomExternalLinks}>
-                  <BottomExternalLink href="https://help.uniswap.org/en/" onClick={toggleOpen}>
-                    Help center ↗
-                  </BottomExternalLink>
-                  <BulletIcon />
-                  <BottomExternalLink href="https://docs.uniswap.org/" onClick={toggleOpen}>
-                    Documentation ↗
-                  </BottomExternalLink>
                   <BulletIcon />
                   <BottomExternalLink
                     onClick={() => {

@@ -117,6 +117,9 @@ export interface Colors {
   deprecated_error: Color
   deprecated_success: Color
   deprecated_warning: Color
+
+  cp0x_primary: Color
+  cp0x_text: Color
 }
 
 declare module 'styled-components/macro' {

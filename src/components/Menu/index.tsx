@@ -244,6 +244,12 @@ export default function Menu() {
                       </div>
                       <MessageCircle opacity={0.6} size={16} />
                     </MenuItem>
+                    <MenuItem href="https://github.com/cp0x-org/pi-uniswap-interface">
+                      <div>
+                        <Trans>Github</Trans>
+                      </div>
+                      <MessageCircle opacity={0.6} size={16} />
+                    </MenuItem>
                     <ToggleMenuItem onClick={() => setMenu('lang')}>
                       <div>
                         <Trans>Language</Trans>

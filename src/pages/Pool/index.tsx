@@ -239,16 +239,6 @@ export default function Pool() {
       link: '/pool/v2',
       external: false,
     },
-    // {
-    //   content: (
-    //     <MenuItem>
-    //       <Trans>Learn</Trans>
-    //       <BookOpen size={16} />
-    //     </MenuItem>
-    //   ),
-    //   link: 'https://docs.uniswap.org/',
-    //   external: true,
-    // },
   ]
 
   return (

@@ -1,4 +1,4 @@
-import { RedesignVariant, useRedesignFlag } from 'featureFlags/flags/redesign'
+// import { RedesignVariant, useRedesignFlag } from 'featureFlags/flags/redesign'
 import React from 'react'
 import styled from 'styled-components/macro'
 import { Z_INDEX } from 'theme'
@@ -25,8 +25,8 @@ export const BodyWrapper = styled.main<{ margin?: string; maxWidth?: string; red
  * The styled container element that wraps the content of most pages and the tabs.
  */
 export default function AppBody({ children, ...rest }: { children: React.ReactNode }) {
-  const redesignFlag = useRedesignFlag()
-  const redesignFlagEnabled = redesignFlag === RedesignVariant.Enabled
+  // const redesignFlag = useRedesignFlag()
+  const redesignFlagEnabled = true
   return (
     <BodyWrapper {...rest} redesignFlag={redesignFlagEnabled}>
       {children}

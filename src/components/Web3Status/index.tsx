@@ -50,37 +50,37 @@ const Web3StatusError = styled(Web3StatusGeneric)`
 `
 
 const Web3StatusConnect = styled(Web3StatusGeneric)<{ faded?: boolean }>`
-  background-color: ${({ theme }) => theme.deprecated_primary4};
+  background-color: ${({ theme }) => theme.cp0x_primary};
   border: none;
 
-  color: ${({ theme }) => theme.deprecated_primaryText1};
+  color: ${({ theme }) => theme.cp0x_text};
   font-weight: 500;
 
   :hover,
   :focus {
-    border: 1px solid ${({ theme }) => darken(0.05, theme.deprecated_primary4)};
-    color: ${({ theme }) => theme.deprecated_primaryText1};
+    border: 1px solid ${({ theme }) => darken(0.05, theme.cp0x_primary)};
+    color: ${({ theme }) => theme.cp0x_text};
   }
 
   ${({ faded }) =>
     faded &&
     css`
-      background-color: ${({ theme }) => theme.deprecated_primary5};
-      border: 1px solid ${({ theme }) => theme.deprecated_primary5};
-      color: ${({ theme }) => theme.deprecated_primaryText1};
+      background-color: ${({ theme }) => theme.cp0x_primary};
+      border: 1px solid ${({ theme }) => theme.cp0x_primary};
+      color: ${({ theme }) => theme.cp0x_text};
 
       :hover,
       :focus {
-        border: 1px solid ${({ theme }) => darken(0.05, theme.deprecated_primary4)};
-        color: ${({ theme }) => darken(0.05, theme.deprecated_primaryText1)};
+        border: 1px solid ${({ theme }) => darken(0.05, theme.cp0x_primary)};
+        color: ${({ theme }) => darken(0.05, theme.cp0x_text)};
       }
     `}
 `
 
 const Web3StatusConnected = styled(Web3StatusGeneric)<{ pending?: boolean }>`
-  background-color: ${({ pending, theme }) => (pending ? theme.deprecated_primary1 : theme.deprecated_bg1)};
-  border: 1px solid ${({ pending, theme }) => (pending ? theme.deprecated_primary1 : theme.deprecated_bg1)};
-  color: ${({ pending, theme }) => (pending ? theme.deprecated_white : theme.deprecated_text1)};
+  background-color: ${({ pending, theme }) => (pending ? theme.cp0x_primary : theme.deprecated_bg1)};
+  border: 1px solid ${({ pending, theme }) => (pending ? theme.cp0x_primary : theme.deprecated_bg1)};
+  color: ${({ pending, theme }) => (pending ? theme.deprecated_white : theme.cp0x_text)};
   font-weight: 500;
   :hover,
   :focus {
@@ -88,8 +88,7 @@ const Web3StatusConnected = styled(Web3StatusGeneric)<{ pending?: boolean }>`
 
     :focus {
       border: 1px solid
-        ${({ pending, theme }) =>
-          pending ? darken(0.1, theme.deprecated_primary1) : darken(0.1, theme.deprecated_bg2)};
+        ${({ pending, theme }) => (pending ? darken(0.1, theme.cp0x_primary) : darken(0.1, theme.deprecated_bg2))};
     }
   }
 `

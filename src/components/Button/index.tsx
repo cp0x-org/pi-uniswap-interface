@@ -80,8 +80,8 @@ export const ButtonPrimary = styled(BaseButton)<{ redesignFlag?: boolean }>`
 `
 
 export const ButtonLight = styled(BaseButton)<{ redesignFlag?: boolean }>`
-  background-color: ${({ theme, redesignFlag }) => (redesignFlag ? theme.accentActionSoft : theme.deprecated_primary5)};
-  color: ${({ theme, redesignFlag }) => (redesignFlag ? theme.accentAction : theme.deprecated_primaryText1)};
+  background-color: ${({ theme, redesignFlag }) => (redesignFlag ? theme.accentActionSoft : theme.cp0x_primary)};
+  color: ${({ theme, redesignFlag }) => (redesignFlag ? theme.accentAction : theme.cp0x_text)};
   font-size: ${({ redesignFlag }) => (redesignFlag ? '20px' : '16px')};
   font-weight: ${({ redesignFlag }) => (redesignFlag ? '600' : '500')};
 

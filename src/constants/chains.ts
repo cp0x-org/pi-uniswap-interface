@@ -19,6 +19,16 @@ export enum SupportedChainId {
 
   CELO = 42220,
   CELO_ALFAJORES = 44787,
+
+  // New networks
+  BSC = 56,
+  // BSC_TESTNET = 97,
+
+  AVALANCHE = 43114,
+  // AVALANCHE_TESTNET = 43113,
+
+  FANTOM = 250,
+  // FANTOM_TESTNET = 4002,
 }
 
 export const CHAIN_IDS_TO_NAMES = {
@@ -35,6 +45,9 @@ export const CHAIN_IDS_TO_NAMES = {
   [SupportedChainId.ARBITRUM_RINKEBY]: 'arbitrum_rinkeby',
   [SupportedChainId.OPTIMISM]: 'optimism',
   [SupportedChainId.OPTIMISTIC_KOVAN]: 'optimistic_kovan',
+  [SupportedChainId.BSC]: 'optimistic_kovan',
+  [SupportedChainId.AVALANCHE]: 'optimistic_kovan',
+  [SupportedChainId.FANTOM]: 'optimistic_kovan',
 }
 
 /**

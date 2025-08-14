@@ -1,7 +1,6 @@
 import { Connector } from '@web3-react/types'
 import {
   coinbaseWalletConnection,
-  fortmaticConnection,
   gnosisSafeConnection,
   injectedConnection,
   networkConnection,
@@ -35,6 +34,8 @@ function getRpcUrls(chainId: SupportedChainId): [string] {
       return ['https://forno.celo.org']
     case SupportedChainId.CELO_ALFAJORES:
       return ['https://alfajores-forno.celo-testnet.org']
+    case SupportedChainId.BSC:
+      return ['https://bsc-mainnet.infura.io/v3/b685c66673a84c0dbd363bc4524c2e73']
     default:
   }
   // Our API-keyed URLs will fail security checks when used with external wallets.
@@ -43,8 +44,8 @@ function getRpcUrls(chainId: SupportedChainId): [string] {
 
 export function isChainAllowed(connector: Connector, chainId: number) {
   switch (connector) {
-    case fortmaticConnection.connector:
-      return chainId === SupportedChainId.MAINNET
+    // case fortmaticConnection.connector:
+    //   return chainId === SupportedChainId.MAINNET
     case injectedConnection.connector:
     case coinbaseWalletConnection.connector:
     case walletConnectConnection.connector:
@@ -57,12 +58,19 @@ export function isChainAllowed(connector: Connector, chainId: number) {
 }
 
 export const switchChain = async (connector: Connector, chainId: SupportedChainId) => {
+  console.log('1switchChain')
   if (!isChainAllowed(connector, chainId)) {
+    console.log('2switchChain')
     throw new Error(`Chain ${chainId} not supported for connector (${typeof connector})`)
+    console.log('22switchChain')
   } else if (connector === walletConnectConnection.connector || connector === networkConnection.connector) {
+    console.log('3switchChain')
     await connector.activate(chainId)
+    console.log('33switchChain')
   } else {
+    console.log('4switchChain')
     const info = getChainInfo(chainId)
+    console.log('44switchChain')
     const addChainParameter = {
       chainId,
       chainName: info.label,
@@ -70,6 +78,8 @@ export const switchChain = async (connector: Connector, chainId: SupportedChainI
       nativeCurrency: info.nativeCurrency,
       blockExplorerUrls: [info.explorer],
     }
+    console.log('444switchChain')
     await connector.activate(addChainParameter)
+    console.log('4444switchChain')
   }
 }

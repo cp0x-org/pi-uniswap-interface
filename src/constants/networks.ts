@@ -26,4 +26,7 @@ export const RPC_URLS: { [key in SupportedChainId]: string } = {
   [SupportedChainId.POLYGON_MUMBAI]: `https://polygon-mumbai.infura.io/v3/${INFURA_KEY}`,
   [SupportedChainId.CELO]: `https://forno.celo.org`,
   [SupportedChainId.CELO_ALFAJORES]: `https://alfajores-forno.celo-testnet.org`,
+  [SupportedChainId.BSC]: `https://bsc-mainnet.infura.io/v3/b685c66673a84c0dbd363bc4524c2e73`,
+  [SupportedChainId.AVALANCHE]: `https://alfajores-forno.celo-testnet.org`,
+  [SupportedChainId.FANTOM]: `https://alfajores-forno.celo-testnet.org`,
 }

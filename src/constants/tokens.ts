@@ -18,6 +18,30 @@ export const USDC_ROPSTEN = new Token(
   'USDC',
   'USD//C'
 )
+
+export const USDC_BSC = new Token(
+  SupportedChainId.BSC,
+  '0x07865c6e87b9f70255377e024ace6630c1eaa37f',
+  6,
+  'USDC',
+  'USD//C'
+)
+
+export const USDC_AVALANCHE = new Token(
+  SupportedChainId.AVALANCHE,
+  '0x07865c6e87b9f70255377e024ace6630c1eaa37f',
+  6,
+  'USDC',
+  'USD//C'
+)
+
+export const USDC_FANTOM = new Token(
+  SupportedChainId.FANTOM,
+  '0x07865c6e87b9f70255377e024ace6630c1eaa37f',
+  6,
+  'USDC',
+  'USD//C'
+)
 export const USDC_RINKEBY = new Token(
   SupportedChainId.RINKEBY,
   '0x4DBCdF9B62e891a7cec5A2568C3F4FAF9E8Abe2b',
@@ -137,6 +161,9 @@ export const USDC: { [chainId in SupportedChainId]: Token } = {
   [SupportedChainId.RINKEBY]: USDC_RINKEBY,
   [SupportedChainId.KOVAN]: USDC_KOVAN,
   [SupportedChainId.ROPSTEN]: USDC_ROPSTEN,
+  [SupportedChainId.BSC]: USDC_BSC,
+  [SupportedChainId.AVALANCHE]: USDC_AVALANCHE,
+  [SupportedChainId.FANTOM]: USDC_FANTOM,
 }
 export const DAI_POLYGON = new Token(
   SupportedChainId.POLYGON,
@@ -342,6 +369,9 @@ export const UNI: { [chainId: number]: Token } = {
   [SupportedChainId.ROPSTEN]: new Token(SupportedChainId.ROPSTEN, UNI_ADDRESS[3], 18, 'UNI', 'Uniswap'),
   [SupportedChainId.GOERLI]: new Token(SupportedChainId.GOERLI, UNI_ADDRESS[5], 18, 'UNI', 'Uniswap'),
   [SupportedChainId.KOVAN]: new Token(SupportedChainId.KOVAN, UNI_ADDRESS[42], 18, 'UNI', 'Uniswap'),
+  [SupportedChainId.BSC]: new Token(SupportedChainId.BSC, UNI_ADDRESS[42], 18, 'UNI', 'Uniswap'),
+  [SupportedChainId.AVALANCHE]: new Token(SupportedChainId.AVALANCHE, UNI_ADDRESS[42], 18, 'UNI', 'Uniswap'),
+  [SupportedChainId.FANTOM]: new Token(SupportedChainId.FANTOM, UNI_ADDRESS[42], 18, 'UNI', 'Uniswap'),
 }
 
 export const WRAPPED_NATIVE_CURRENCY: { [chainId: number]: Token | undefined } = {
@@ -387,6 +417,14 @@ export const WRAPPED_NATIVE_CURRENCY: { [chainId: number]: Token | undefined } =
     18,
     'WMATIC',
     'Wrapped MATIC'
+  ),
+
+  [SupportedChainId.BSC]: new Token(
+    SupportedChainId.BSC,
+    '0x9c3C9283D3e44854697Cd22D3Faa240Cfb032889',
+    18,
+    'WMATIC',
+    'Wrapped BSC'
   ),
 }
 

@@ -278,9 +278,11 @@ const NETWORK_SELECTOR_CHAINS = [
   SupportedChainId.OPTIMISM,
   SupportedChainId.ARBITRUM_ONE,
   SupportedChainId.CELO,
-  SupportedChainId.BSC,
-  // SupportedChainId.AVALANCHE,
-  // SupportedChainId.FANTOM,
+  SupportedChainId.AVALANCHE,
+  SupportedChainId.BNB,
+  SupportedChainId.BASE,
+  SupportedChainId.ZKSYNC,
+  SupportedChainId.WORLDCHAIN,
 ]
 
 export default function NetworkSelector() {

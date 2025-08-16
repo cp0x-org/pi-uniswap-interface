@@ -20,15 +20,16 @@ export enum SupportedChainId {
   CELO = 42220,
   CELO_ALFAJORES = 44787,
 
-  // New networks
-  BSC = 56,
-  // BSC_TESTNET = 97,
-
   AVALANCHE = 43114,
-  // AVALANCHE_TESTNET = 43113,
+  BNB = 56,
+  UNICHAIN = 130,
+  BASE = 8453,
+  ZKSYNC = 324,
+  WORLDCHAIN = 480,
 
-  FANTOM = 250,
-  // FANTOM_TESTNET = 4002,
+  // ZORA = 7777777,
+  // BLAST = 81457,
+  // SONEIUM = 1868,
 }
 
 export const CHAIN_IDS_TO_NAMES = {
@@ -45,9 +46,13 @@ export const CHAIN_IDS_TO_NAMES = {
   [SupportedChainId.ARBITRUM_RINKEBY]: 'arbitrum_rinkeby',
   [SupportedChainId.OPTIMISM]: 'optimism',
   [SupportedChainId.OPTIMISTIC_KOVAN]: 'optimistic_kovan',
-  [SupportedChainId.BSC]: 'optimistic_kovan',
-  [SupportedChainId.AVALANCHE]: 'optimistic_kovan',
-  [SupportedChainId.FANTOM]: 'optimistic_kovan',
+
+  [SupportedChainId.AVALANCHE]: 'avalanche',
+  [SupportedChainId.BNB]: 'bsc',
+  [SupportedChainId.BASE]: 'base',
+  [SupportedChainId.ZKSYNC]: 'zksync',
+  [SupportedChainId.WORLDCHAIN]: 'worldchain',
+  [SupportedChainId.UNICHAIN]: 'unichain',
 }
 
 /**
@@ -67,6 +72,12 @@ export const SUPPORTED_GAS_ESTIMATE_CHAIN_IDS = [
   SupportedChainId.CELO,
   SupportedChainId.OPTIMISM,
   SupportedChainId.ARBITRUM_ONE,
+  SupportedChainId.AVALANCHE,
+  SupportedChainId.BNB,
+  SupportedChainId.BASE,
+  SupportedChainId.UNICHAIN,
+  SupportedChainId.ZKSYNC,
+  SupportedChainId.WORLDCHAIN,
 ]
 
 /**
@@ -103,6 +114,11 @@ export const L1_CHAIN_IDS = [
   SupportedChainId.POLYGON_MUMBAI,
   SupportedChainId.CELO,
   SupportedChainId.CELO_ALFAJORES,
+
+  SupportedChainId.AVALANCHE,
+  SupportedChainId.BNB,
+  SupportedChainId.UNICHAIN,
+  SupportedChainId.WORLDCHAIN,
 ] as const
 
 export type SupportedL1ChainId = typeof L1_CHAIN_IDS[number]
@@ -116,6 +132,8 @@ export const L2_CHAIN_IDS = [
   SupportedChainId.ARBITRUM_RINKEBY,
   SupportedChainId.OPTIMISM,
   SupportedChainId.OPTIMISTIC_KOVAN,
+  SupportedChainId.BASE,
+  SupportedChainId.ZKSYNC,
 ] as const
 
 export type SupportedL2ChainId = typeof L2_CHAIN_IDS[number]

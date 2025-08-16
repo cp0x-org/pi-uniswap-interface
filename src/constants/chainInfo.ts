@@ -1,7 +1,12 @@
+import avalancheLogoUrl from 'assets/images/avalanche.png'
+import baseLogoUrl from 'assets/images/base.png'
+import bnbLogoUrl from 'assets/images/bnb.png'
 import celoCircleLogoUrl from 'assets/images/celoCircle.png'
 import ethereumLogoUrl from 'assets/images/ethereum-logo.png'
 import optimismCircleLogoUrl from 'assets/images/optimismCircle.png'
 import polygonCircleLogoUrl from 'assets/images/polygonCircle.png'
+import worldchainLogoUrl from 'assets/images/worldchain.png'
+import zkSyncLogoUrl from 'assets/images/zksync.png'
 import arbitrumLogoUrl from 'assets/svg/arbitrum_logo.svg'
 import arbitrumCircleLogoUrl from 'assets/svg/arbitrum_logo.svg'
 import celoLogo from 'assets/svg/celo_logo.svg'
@@ -11,7 +16,7 @@ import ms from 'ms.macro'
 import { colorsDark } from 'theme/colors'
 
 import { SupportedChainId, SupportedL1ChainId, SupportedL2ChainId } from './chains'
-import { ARBITRUM_LIST, CELO_LIST, OPTIMISM_LIST } from './lists'
+import { ARBITRUM_LIST, AVALANCHE_LIST, CELO_LIST, OPTIMISM_LIST } from './lists'
 
 export enum NetworkType {
   L1,
@@ -55,38 +60,6 @@ export type ChainInfoMap = { readonly [chainId: number]: L1ChainInfo | L2ChainIn
 } & { readonly [chainId in SupportedL1ChainId]: L1ChainInfo }
 
 const CHAIN_INFO: ChainInfoMap = {
-  [SupportedChainId.BSC]: {
-    networkType: NetworkType.L1,
-    docs: 'https://docs.uniswap.org/',
-    explorer: 'https://etherscan.io/',
-    infoLink: 'https://info.uniswap.org/#/',
-    label: 'Ethereum',
-    logoUrl: ethereumLogoUrl,
-    nativeCurrency: { name: 'Ether', symbol: 'ETH', decimals: 18 },
-    color: colorsDark.chain_1,
-  },
-
-  [SupportedChainId.AVALANCHE]: {
-    networkType: NetworkType.L1,
-    docs: 'https://docs.uniswap.org/',
-    explorer: 'https://etherscan.io/',
-    infoLink: 'https://info.uniswap.org/#/',
-    label: 'Ethereum',
-    logoUrl: ethereumLogoUrl,
-    nativeCurrency: { name: 'Ether', symbol: 'ETH', decimals: 18 },
-    color: colorsDark.chain_1,
-  },
-
-  [SupportedChainId.FANTOM]: {
-    networkType: NetworkType.L1,
-    docs: 'https://docs.uniswap.org/',
-    explorer: 'https://etherscan.io/',
-    infoLink: 'https://info.uniswap.org/#/',
-    label: 'Ethereum',
-    logoUrl: ethereumLogoUrl,
-    nativeCurrency: { name: 'Ether', symbol: 'ETH', decimals: 18 },
-    color: colorsDark.chain_1,
-  },
   [SupportedChainId.MAINNET]: {
     networkType: NetworkType.L1,
     docs: 'https://docs.uniswap.org/',
@@ -250,36 +223,78 @@ const CHAIN_INFO: ChainInfoMap = {
     defaultListUrl: CELO_LIST,
   },
 
-  [SupportedChainId.BSC]: {
-    networkType: NetworkType.L1,
-    docs: 'https://docs.uniswap.org/',
-    explorer: 'https://etherscan.io/',
-    infoLink: 'https://info.uniswap.org/#/',
-    label: 'Bsc',
-    logoUrl: ethereumLogoUrl,
-    nativeCurrency: { name: 'Ether', symbol: 'ETH', decimals: 18 },
-    color: colorsDark.chain_1,
-  },
-
   [SupportedChainId.AVALANCHE]: {
     networkType: NetworkType.L1,
     docs: 'https://docs.uniswap.org/',
     explorer: 'https://etherscan.io/',
     infoLink: 'https://info.uniswap.org/#/',
-    label: 'ava',
-    logoUrl: ethereumLogoUrl,
-    nativeCurrency: { name: 'Ether', symbol: 'ETH', decimals: 18 },
+    label: 'Avalanche',
+    logoUrl: avalancheLogoUrl,
+    nativeCurrency: { name: 'Avalanche', symbol: 'AVAX', decimals: 18 },
     color: colorsDark.chain_1,
+    defaultListUrl: AVALANCHE_LIST,
   },
 
-  [SupportedChainId.FANTOM]: {
+  [SupportedChainId.BNB]: {
     networkType: NetworkType.L1,
     docs: 'https://docs.uniswap.org/',
     explorer: 'https://etherscan.io/',
     infoLink: 'https://info.uniswap.org/#/',
-    label: 'fantom',
-    logoUrl: ethereumLogoUrl,
-    nativeCurrency: { name: 'Ether', symbol: 'ETH', decimals: 18 },
+    label: 'BSC',
+    logoUrl: bnbLogoUrl,
+    nativeCurrency: { name: 'BNB', symbol: 'BNB', decimals: 18 },
+    color: colorsDark.chain_1,
+  },
+
+  [SupportedChainId.UNICHAIN]: {
+    networkType: NetworkType.L1,
+    docs: 'https://docs.uniswap.org/',
+    explorer: 'https://etherscan.io/',
+    infoLink: 'https://info.uniswap.org/#/',
+    label: 'Unichain',
+    logoUrl: '',
+    nativeCurrency: { name: 'Uni', symbol: 'UNI', decimals: 18 },
+    color: colorsDark.chain_1,
+  },
+
+  [SupportedChainId.BASE]: {
+    networkType: NetworkType.L2,
+    docs: 'https://docs.uniswap.org/',
+    explorer: 'https://etherscan.io/',
+    infoLink: 'https://info.uniswap.org/#/',
+    label: 'Base',
+    logoUrl: baseLogoUrl,
+    nativeCurrency: { name: 'Base', symbol: 'BASE', decimals: 18 },
+    color: colorsDark.chain_1,
+
+    statusPage: 'https://status.base.org/',
+    bridge: 'https://app.garden.finance/?output-chain=base&output-asset=cbBTC',
+    defaultListUrl: '',
+  },
+
+  [SupportedChainId.ZKSYNC]: {
+    networkType: NetworkType.L2,
+    docs: 'https://docs.uniswap.org/',
+    explorer: 'https://etherscan.io/',
+    infoLink: 'https://info.uniswap.org/#/',
+    label: 'ZKsync',
+    logoUrl: zkSyncLogoUrl,
+    nativeCurrency: { name: 'zkSync', symbol: 'ZK', decimals: 18 },
+    color: colorsDark.chain_1,
+
+    statusPage: 'https://uptime.com/statuspage/era',
+    bridge: 'https://portal.zksync.io/bridge',
+    defaultListUrl: '',
+  },
+
+  [SupportedChainId.WORLDCHAIN]: {
+    networkType: NetworkType.L1,
+    docs: 'https://docs.uniswap.org/',
+    explorer: 'https://etherscan.io/',
+    infoLink: 'https://info.uniswap.org/#/',
+    label: 'Worldchain',
+    logoUrl: worldchainLogoUrl,
+    nativeCurrency: { name: 'Worldcoin', symbol: 'WLD', decimals: 18 },
     color: colorsDark.chain_1,
   },
 }

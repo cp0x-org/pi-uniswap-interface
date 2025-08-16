@@ -3,6 +3,7 @@ import { JsonRpcProvider } from '@ethersproject/providers'
 import { SupportedChainId } from './chains'
 
 const INFURA_KEY = process.env.REACT_APP_INFURA_KEY
+const ALCHEMY_KEY = process.env.REACT_APP_ALCHEMY_KEY
 if (typeof INFURA_KEY === 'undefined') {
   throw new Error(`REACT_APP_INFURA_KEY must be a defined environment variable`)
 }
@@ -26,7 +27,15 @@ export const RPC_URLS: { [key in SupportedChainId]: string } = {
   [SupportedChainId.POLYGON_MUMBAI]: `https://polygon-mumbai.infura.io/v3/${INFURA_KEY}`,
   [SupportedChainId.CELO]: `https://forno.celo.org`,
   [SupportedChainId.CELO_ALFAJORES]: `https://alfajores-forno.celo-testnet.org`,
-  [SupportedChainId.BSC]: `https://bsc-mainnet.infura.io/v3/b685c66673a84c0dbd363bc4524c2e73`,
-  [SupportedChainId.AVALANCHE]: `https://alfajores-forno.celo-testnet.org`,
-  [SupportedChainId.FANTOM]: `https://alfajores-forno.celo-testnet.org`,
+
+  [SupportedChainId.BNB]: `https://bsc-mainnet.infura.io/v3/${INFURA_KEY}`,
+  [SupportedChainId.AVALANCHE]: `https://avalanche-mainnet.infura.io/v3/${INFURA_KEY}`,
+  [SupportedChainId.BASE]: `https://base-mainnet.infura.io/v3/${INFURA_KEY}`,
+  [SupportedChainId.ZKSYNC]: `https://zksync-mainnet.infura.io/v3/${INFURA_KEY}`,
+  [SupportedChainId.UNICHAIN]: `https://unichain-mainnet.infura.io/v3/${INFURA_KEY}`,
+  [SupportedChainId.WORLDCHAIN]: `https://worldchain-mainnet.g.alchemy.com/v2/${ALCHEMY_KEY}`,
+
+  // [SupportedChainId.BLAST]: `https://blast-mainnet.infura.io/v3/${INFURA_KEY}`,
+  // [SupportedChainId.SONEIUM]: `https://soneium-mainnet.g.alchemy.com/v2/${ALCHEMY_KEY}`,
+  // [SupportedChainId.ZORA]: `https://zora-mainnet.g.alchemy.com/v2/${ALCHEMY_KEY}`,
 }

@@ -34,7 +34,7 @@ function getRpcUrls(chainId: SupportedChainId): [string] {
       return ['https://forno.celo.org']
     case SupportedChainId.CELO_ALFAJORES:
       return ['https://alfajores-forno.celo-testnet.org']
-    case SupportedChainId.BSC:
+    case SupportedChainId.BNB:
       return ['https://bsc-mainnet.infura.io/v3/b685c66673a84c0dbd363bc4524c2e73']
     default:
   }

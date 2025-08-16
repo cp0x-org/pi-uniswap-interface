@@ -19,29 +19,70 @@ export const USDC_ROPSTEN = new Token(
   'USD//C'
 )
 
-export const USDC_BSC = new Token(
-  SupportedChainId.BSC,
-  '0x07865c6e87b9f70255377e024ace6630c1eaa37f',
-  6,
-  'USDC',
-  'USD//C'
-)
-
 export const USDC_AVALANCHE = new Token(
   SupportedChainId.AVALANCHE,
-  '0x07865c6e87b9f70255377e024ace6630c1eaa37f',
+  '0xB97EF9Ef8734C71904D8002F8b6Bc66Dd9c48a6E',
   6,
   'USDC',
   'USD//C'
 )
 
-export const USDC_FANTOM = new Token(
-  SupportedChainId.FANTOM,
-  '0x07865c6e87b9f70255377e024ace6630c1eaa37f',
+export const USDC_BNB = new Token(
+  SupportedChainId.BNB,
+  '0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d',
   6,
   'USDC',
   'USD//C'
 )
+
+export const USDC_BASE = new Token(
+  SupportedChainId.BASE,
+  '0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913',
+  6,
+  'USDC',
+  'USD//C'
+)
+
+// export const USDC_BLAST = new Token(
+//   SupportedChainId.BLAST,
+//   '0x07865c6e87b9f70255377e024ace6630c1eaa37f',
+//   6,
+//   'USDC',
+//   'USD//C'
+// )
+
+export const USDC_UNICHAIN = new Token(
+  SupportedChainId.UNICHAIN,
+  '0x078d782b760474a361dda0af3839290b0ef57ad6',
+  6,
+  'USDC',
+  'USD//C'
+)
+
+export const USDC_WORLDCHAIN = new Token(
+  SupportedChainId.WORLDCHAIN,
+  '0x79a02482a880bce3f13e09da970dc34db4cd24d1',
+  6,
+  'USDC',
+  'USD//C'
+)
+
+export const USDC_ZKSYNC = new Token(
+  SupportedChainId.ZKSYNC,
+  '0x1d17CBcF0D6D143135aE902365D2E5e2A16538D4',
+  6,
+  'USDC',
+  'USD//C'
+)
+
+// export const USDC_ZORA = new Token(
+//   SupportedChainId.ZORA,
+//   '0x07865c6e87b9f70255377e024ace6630c1eaa37f',
+//   6,
+//   'USDC',
+//   'USD//C'
+// )
+
 export const USDC_RINKEBY = new Token(
   SupportedChainId.RINKEBY,
   '0x4DBCdF9B62e891a7cec5A2568C3F4FAF9E8Abe2b',
@@ -161,9 +202,15 @@ export const USDC: { [chainId in SupportedChainId]: Token } = {
   [SupportedChainId.RINKEBY]: USDC_RINKEBY,
   [SupportedChainId.KOVAN]: USDC_KOVAN,
   [SupportedChainId.ROPSTEN]: USDC_ROPSTEN,
-  [SupportedChainId.BSC]: USDC_BSC,
+
   [SupportedChainId.AVALANCHE]: USDC_AVALANCHE,
-  [SupportedChainId.FANTOM]: USDC_FANTOM,
+  [SupportedChainId.BNB]: USDC_BNB,
+  [SupportedChainId.BASE]: USDC_BNB,
+  // [SupportedChainId.BLAST]: USDC_BNB,
+  [SupportedChainId.UNICHAIN]: USDC_BNB,
+  [SupportedChainId.WORLDCHAIN]: USDC_BNB,
+  [SupportedChainId.ZKSYNC]: USDC_BNB,
+  // [SupportedChainId.ZORA]: USDC_BNB,
 }
 export const DAI_POLYGON = new Token(
   SupportedChainId.POLYGON,
@@ -369,9 +416,8 @@ export const UNI: { [chainId: number]: Token } = {
   [SupportedChainId.ROPSTEN]: new Token(SupportedChainId.ROPSTEN, UNI_ADDRESS[3], 18, 'UNI', 'Uniswap'),
   [SupportedChainId.GOERLI]: new Token(SupportedChainId.GOERLI, UNI_ADDRESS[5], 18, 'UNI', 'Uniswap'),
   [SupportedChainId.KOVAN]: new Token(SupportedChainId.KOVAN, UNI_ADDRESS[42], 18, 'UNI', 'Uniswap'),
-  [SupportedChainId.BSC]: new Token(SupportedChainId.BSC, UNI_ADDRESS[42], 18, 'UNI', 'Uniswap'),
+  [SupportedChainId.BNB]: new Token(SupportedChainId.BNB, UNI_ADDRESS[42], 18, 'UNI', 'Uniswap'),
   [SupportedChainId.AVALANCHE]: new Token(SupportedChainId.AVALANCHE, UNI_ADDRESS[42], 18, 'UNI', 'Uniswap'),
-  [SupportedChainId.FANTOM]: new Token(SupportedChainId.FANTOM, UNI_ADDRESS[42], 18, 'UNI', 'Uniswap'),
 }
 
 export const WRAPPED_NATIVE_CURRENCY: { [chainId: number]: Token | undefined } = {
@@ -419,17 +465,69 @@ export const WRAPPED_NATIVE_CURRENCY: { [chainId: number]: Token | undefined } =
     'Wrapped MATIC'
   ),
 
-  [SupportedChainId.BSC]: new Token(
-    SupportedChainId.BSC,
-    '0x9c3C9283D3e44854697Cd22D3Faa240Cfb032889',
+  [SupportedChainId.AVALANCHE]: new Token(
+    SupportedChainId.AVALANCHE,
+    '0xB31f66AA3C1e785363F0875A1B74E27b85FD66c7',
     18,
-    'WMATIC',
-    'Wrapped BSC'
+    'WAVAX',
+    'Wrapped Avax'
+  ),
+  [SupportedChainId.BNB]: new Token(
+    SupportedChainId.BNB,
+    '0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c',
+    18,
+    'WBNB',
+    'Wrapped BNB'
+  ),
+
+  [SupportedChainId.BASE]: new Token(
+    SupportedChainId.BASE,
+    '0x4200000000000000000000000000000000000006',
+    18,
+    'WETH',
+    'Wrapped ETH'
+  ),
+
+  [SupportedChainId.UNICHAIN]: new Token(
+    SupportedChainId.UNICHAIN,
+    '0x4200000000000000000000000000000000000006',
+    18,
+    'WETH',
+    'Wrapped ETH'
+  ),
+  [SupportedChainId.WORLDCHAIN]: new Token(
+    SupportedChainId.WORLDCHAIN,
+    '0x4200000000000000000000000000000000000006',
+    18,
+    'WETH',
+    'Wrapped ETH'
+  ),
+  [SupportedChainId.ZKSYNC]: new Token(
+    SupportedChainId.ZKSYNC,
+    '0x5aea5775959fbc2557cc8789bc1bf90a239d9a91',
+    18,
+    'WETH',
+    'Wrapped ETH'
   ),
 }
 
 export function isCelo(chainId: number): chainId is SupportedChainId.CELO | SupportedChainId.CELO_ALFAJORES {
   return chainId === SupportedChainId.CELO_ALFAJORES || chainId === SupportedChainId.CELO
+}
+
+export function isAvalanche(chainId: number): chainId is SupportedChainId.AVALANCHE {
+  return chainId === SupportedChainId.AVALANCHE
+}
+
+export function isUseQuoterV2(chainId: number): boolean {
+  return (
+    chainId === SupportedChainId.AVALANCHE ||
+    chainId === SupportedChainId.BNB ||
+    chainId === SupportedChainId.BASE ||
+    chainId === SupportedChainId.UNICHAIN ||
+    chainId === SupportedChainId.WORLDCHAIN ||
+    chainId === SupportedChainId.ZKSYNC
+  )
 }
 
 function getCeloNativeCurrency(chainId: number) {
@@ -465,9 +563,29 @@ class MaticNativeCurrency extends NativeCurrency {
   }
 }
 
+class AvaxNativeCurrency extends NativeCurrency {
+  equals(other: Currency): boolean {
+    return other.isNative && other.chainId === this.chainId
+  }
+
+  get wrapped(): Token {
+    if (!isAvalanche(this.chainId)) throw new Error('Not avalanche')
+    const wrapped = WRAPPED_NATIVE_CURRENCY[this.chainId]
+    invariant(wrapped instanceof Token)
+    return wrapped
+  }
+
+  public constructor(chainId: number) {
+    if (!isAvalanche(chainId)) throw new Error('Not avalanche')
+    super(chainId, 18, 'AVAX', 'Avalanche')
+  }
+}
+
 export class ExtendedEther extends Ether {
   public get wrapped(): Token {
     const wrapped = WRAPPED_NATIVE_CURRENCY[this.chainId]
+    console.log('wrapped')
+    console.log(wrapped)
     if (wrapped) return wrapped
     throw new Error('Unsupported chain ID')
   }
@@ -483,10 +601,13 @@ const cachedNativeCurrency: { [chainId: number]: NativeCurrency | Token } = {}
 export function nativeOnChain(chainId: number): NativeCurrency | Token {
   if (cachedNativeCurrency[chainId]) return cachedNativeCurrency[chainId]
   let nativeCurrency: NativeCurrency | Token
+
   if (isMatic(chainId)) {
     nativeCurrency = new MaticNativeCurrency(chainId)
   } else if (isCelo(chainId)) {
     nativeCurrency = getCeloNativeCurrency(chainId)
+  } else if (isAvalanche(chainId)) {
+    nativeCurrency = new AvaxNativeCurrency(chainId)
   } else {
     nativeCurrency = ExtendedEther.onChain(chainId)
   }

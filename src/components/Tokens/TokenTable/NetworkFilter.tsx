@@ -16,9 +16,8 @@ const NETWORKS = [
   SupportedChainId.ARBITRUM_ONE,
   SupportedChainId.POLYGON,
   SupportedChainId.OPTIMISM,
-  SupportedChainId.BSC,
+  SupportedChainId.BNB,
   SupportedChainId.AVALANCHE,
-  SupportedChainId.FANTOM,
   SupportedChainId.CELO,
 ]
 

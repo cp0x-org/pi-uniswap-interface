@@ -11,6 +11,8 @@ import {
   CUSD_CELO_ALFAJORES,
   DAI,
   DAI_ARBITRUM_ONE,
+  DAI_AVALANCHE,
+  DAI_BNB,
   DAI_OPTIMISM,
   DAI_POLYGON,
   ETH2X_FLI,
@@ -26,19 +28,35 @@ import {
   SWISE,
   TRIBE,
   USDC_ARBITRUM,
+  USDC_AVALANCHE,
+  USDC_BASE,
+  USDC_BNB,
   USDC_MAINNET,
   USDC_OPTIMISM,
   USDC_POLYGON,
+  USDC_UNICHAIN,
+  USDC_WORLDCHAIN,
+  USDC_ZKSYNC,
   USDT,
   USDT_ARBITRUM_ONE,
+  USDT_AVALANCHE,
+  USDT_BASE,
+  USDT_BNB,
   USDT_OPTIMISM,
   USDT_POLYGON,
+  USDT_ZKSYNC,
   WBTC,
   WBTC_ARBITRUM_ONE,
   WBTC_OPTIMISM,
   WBTC_POLYGON,
+  WETH_AVALANCHE,
+  WETH_BASE,
+  WETH_BNB,
   WETH_POLYGON,
   WETH_POLYGON_MUMBAI,
+  WETH_UNICHAIN,
+  WETH_WORLDCHAIN,
+  WETH_ZKSYNC,
   WRAPPED_NATIVE_CURRENCY,
 } from './tokens'
 
@@ -86,6 +104,47 @@ export const BASES_TO_CHECK_TRADES_AGAINST: ChainTokenList = {
     WETH_POLYGON,
   ],
   [SupportedChainId.CELO]: [CUSD_CELO, CEUR_CELO, CMC02_CELO, PORTAL_USDC_CELO, PORTAL_ETH_CELO],
+
+  [SupportedChainId.AVALANCHE]: [
+    ...WRAPPED_NATIVE_CURRENCIES_ONLY[SupportedChainId.AVALANCHE],
+    DAI_AVALANCHE,
+    USDC_AVALANCHE,
+    USDT_AVALANCHE,
+    WETH_AVALANCHE,
+  ],
+  [SupportedChainId.BNB]: [
+    ...WRAPPED_NATIVE_CURRENCIES_ONLY[SupportedChainId.BNB],
+    DAI_BNB,
+    USDC_BNB,
+    USDT_BNB,
+    WETH_BNB,
+  ],
+  [SupportedChainId.BASE]: [...WRAPPED_NATIVE_CURRENCIES_ONLY[SupportedChainId.BASE], USDC_BASE, USDT_BASE, WETH_BASE],
+  [SupportedChainId.ZKSYNC]: [
+    ...WRAPPED_NATIVE_CURRENCIES_ONLY[SupportedChainId.ZKSYNC],
+    USDC_ZKSYNC,
+    USDT_ZKSYNC,
+    WETH_ZKSYNC,
+  ],
+
+  [SupportedChainId.WORLDCHAIN]: [
+    ...WRAPPED_NATIVE_CURRENCIES_ONLY[SupportedChainId.WORLDCHAIN],
+    USDC_WORLDCHAIN,
+    WETH_WORLDCHAIN,
+  ],
+
+  [SupportedChainId.UNICHAIN]: [
+    ...WRAPPED_NATIVE_CURRENCIES_ONLY[SupportedChainId.UNICHAIN],
+    USDC_UNICHAIN,
+    WETH_UNICHAIN,
+  ],
+
+  [SupportedChainId.ZKSYNC]: [
+    ...WRAPPED_NATIVE_CURRENCIES_ONLY[SupportedChainId.ZKSYNC],
+    USDC_ZKSYNC,
+    USDT_ZKSYNC,
+    WETH_ZKSYNC,
+  ],
 }
 export const ADDITIONAL_BASES: { [chainId: number]: { [tokenAddress: string]: Token[] } } = {
   [SupportedChainId.MAINNET]: {
@@ -186,7 +245,21 @@ export const COMMON_BASES: ChainCurrencyList = {
     CEUR_CELO_ALFAJORES,
   ],
 
-  [SupportedChainId.AVALANCHE]: [nativeOnChain(SupportedChainId.AVALANCHE)],
+  [SupportedChainId.AVALANCHE]: [
+    nativeOnChain(SupportedChainId.AVALANCHE),
+    DAI_AVALANCHE,
+    USDC_AVALANCHE,
+    USDT_AVALANCHE,
+    WETH_AVALANCHE,
+  ],
+
+  [SupportedChainId.BNB]: [nativeOnChain(SupportedChainId.BNB), DAI_BNB, USDC_BNB, USDT_BNB, WETH_BNB],
+
+  [SupportedChainId.BASE]: [nativeOnChain(SupportedChainId.BASE), USDC_BASE, USDT_BASE, WETH_BASE],
+
+  [SupportedChainId.ZKSYNC]: [nativeOnChain(SupportedChainId.ZKSYNC), USDC_ZKSYNC, USDT_ZKSYNC, WETH_ZKSYNC],
+
+  [SupportedChainId.WORLDCHAIN]: [nativeOnChain(SupportedChainId.WORLDCHAIN), USDC_WORLDCHAIN, WETH_WORLDCHAIN],
 }
 
 // used to construct the list of all pairs we consider by default in the frontend

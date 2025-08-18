@@ -16,7 +16,7 @@ import ms from 'ms.macro'
 import { colorsDark } from 'theme/colors'
 
 import { SupportedChainId, SupportedL1ChainId, SupportedL2ChainId } from './chains'
-import { ARBITRUM_LIST, AVALANCHE_LIST, CELO_LIST, OPTIMISM_LIST } from './lists'
+import { ARBITRUM_LIST, AVALANCHE_LIST, BASE_LIST, BNB_LIST, CELO_LIST, OPTIMISM_LIST, ZKSYNC_LIST } from './lists'
 
 export enum NetworkType {
   L1,
@@ -226,11 +226,11 @@ const CHAIN_INFO: ChainInfoMap = {
   [SupportedChainId.AVALANCHE]: {
     networkType: NetworkType.L1,
     docs: 'https://docs.uniswap.org/',
-    explorer: 'https://etherscan.io/',
+    explorer: 'https://avascan.info/',
     infoLink: 'https://info.uniswap.org/#/',
     label: 'Avalanche',
     logoUrl: avalancheLogoUrl,
-    nativeCurrency: { name: 'Avalanche', symbol: 'AVAX', decimals: 18 },
+    nativeCurrency: { name: 'AVAX', symbol: 'AVAX', decimals: 18 },
     color: colorsDark.chain_1,
     defaultListUrl: AVALANCHE_LIST,
   },
@@ -238,29 +238,31 @@ const CHAIN_INFO: ChainInfoMap = {
   [SupportedChainId.BNB]: {
     networkType: NetworkType.L1,
     docs: 'https://docs.uniswap.org/',
-    explorer: 'https://etherscan.io/',
+    explorer: 'https://bscscan.com/',
     infoLink: 'https://info.uniswap.org/#/',
     label: 'BSC',
     logoUrl: bnbLogoUrl,
     nativeCurrency: { name: 'BNB', symbol: 'BNB', decimals: 18 },
     color: colorsDark.chain_1,
+    defaultListUrl: BNB_LIST,
   },
 
   [SupportedChainId.UNICHAIN]: {
     networkType: NetworkType.L1,
     docs: 'https://docs.uniswap.org/',
-    explorer: 'https://etherscan.io/',
+    explorer: 'https://unichain.blockscout.com/',
     infoLink: 'https://info.uniswap.org/#/',
     label: 'Unichain',
     logoUrl: '',
     nativeCurrency: { name: 'Uni', symbol: 'UNI', decimals: 18 },
     color: colorsDark.chain_1,
+    defaultListUrl: '',
   },
 
   [SupportedChainId.BASE]: {
     networkType: NetworkType.L2,
     docs: 'https://docs.uniswap.org/',
-    explorer: 'https://etherscan.io/',
+    explorer: 'https://basescan.org/',
     infoLink: 'https://info.uniswap.org/#/',
     label: 'Base',
     logoUrl: baseLogoUrl,
@@ -269,13 +271,13 @@ const CHAIN_INFO: ChainInfoMap = {
 
     statusPage: 'https://status.base.org/',
     bridge: 'https://app.garden.finance/?output-chain=base&output-asset=cbBTC',
-    defaultListUrl: '',
+    defaultListUrl: BASE_LIST,
   },
 
   [SupportedChainId.ZKSYNC]: {
     networkType: NetworkType.L2,
     docs: 'https://docs.uniswap.org/',
-    explorer: 'https://etherscan.io/',
+    explorer: 'https://explorer.zksync.io/',
     infoLink: 'https://info.uniswap.org/#/',
     label: 'ZKsync',
     logoUrl: zkSyncLogoUrl,
@@ -284,18 +286,19 @@ const CHAIN_INFO: ChainInfoMap = {
 
     statusPage: 'https://uptime.com/statuspage/era',
     bridge: 'https://portal.zksync.io/bridge',
-    defaultListUrl: '',
+    defaultListUrl: ZKSYNC_LIST,
   },
 
   [SupportedChainId.WORLDCHAIN]: {
     networkType: NetworkType.L1,
     docs: 'https://docs.uniswap.org/',
-    explorer: 'https://etherscan.io/',
+    explorer: 'https://worldscan.org/',
     infoLink: 'https://info.uniswap.org/#/',
     label: 'Worldchain',
     logoUrl: worldchainLogoUrl,
     nativeCurrency: { name: 'Worldcoin', symbol: 'WLD', decimals: 18 },
     color: colorsDark.chain_1,
+    defaultListUrl: '',
   },
 }
 

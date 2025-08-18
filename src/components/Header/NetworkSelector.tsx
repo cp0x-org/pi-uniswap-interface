@@ -205,6 +205,18 @@ const ExplorerLabel = ({ chainId }: { chainId: SupportedChainId }) => {
     case SupportedChainId.CELO:
     case SupportedChainId.CELO_ALFAJORES:
       return <Trans>Blockscout</Trans>
+    case SupportedChainId.AVALANCHE:
+      return <Trans>Avascan</Trans>
+    case SupportedChainId.BNB:
+      return <Trans>Bscscan</Trans>
+    case SupportedChainId.UNICHAIN:
+      return <Trans>Blockscout</Trans>
+    case SupportedChainId.BASE:
+      return <Trans>Basescan</Trans>
+    case SupportedChainId.ZKSYNC:
+      return <Trans>Zksync Explorer</Trans>
+    case SupportedChainId.WORLDCHAIN:
+      return <Trans>Worldscan</Trans>
     default:
       return <Trans>Etherscan</Trans>
   }
@@ -282,7 +294,7 @@ const NETWORK_SELECTOR_CHAINS = [
   SupportedChainId.BNB,
   SupportedChainId.BASE,
   SupportedChainId.ZKSYNC,
-  SupportedChainId.WORLDCHAIN,
+  // SupportedChainId.WORLDCHAIN,
 ]
 
 export default function NetworkSelector() {

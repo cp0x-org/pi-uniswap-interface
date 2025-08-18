@@ -18,6 +18,8 @@ const NETWORKS = [
   SupportedChainId.OPTIMISM,
   SupportedChainId.BNB,
   SupportedChainId.AVALANCHE,
+  SupportedChainId.BASE,
+  SupportedChainId.ZKSYNC,
   SupportedChainId.CELO,
 ]
 

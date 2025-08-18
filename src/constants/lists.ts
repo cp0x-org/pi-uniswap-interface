@@ -18,6 +18,15 @@ export const CELO_LIST = 'https://celo-org.github.io/celo-token-list/celo.tokenl
 export const AVALANCHE_LIST =
   'https://raw.githubusercontent.com/trustwallet/assets/refs/heads/master/blockchains/avalanchec/tokenlist.json'
 
+export const BNB_LIST =
+  'https://raw.githubusercontent.com/trustwallet/assets/refs/heads/master/blockchains/smartchain/tokenlist.json'
+
+export const BASE_LIST =
+  'https://raw.githubusercontent.com/trustwallet/assets/refs/heads/master/blockchains/base/tokenlist.json'
+
+export const ZKSYNC_LIST =
+  'https://raw.githubusercontent.com/trustwallet/assets/refs/heads/master/blockchains/zksync/tokenlist.json'
+
 export const UNSUPPORTED_LIST_URLS: string[] = [BA_LIST]
 
 // this is the default list of lists that are exposed to users
@@ -38,6 +47,9 @@ const DEFAULT_LIST_OF_LISTS_TO_DISPLAY: string[] = [
   OPTIMISM_LIST,
   CELO_LIST,
   AVALANCHE_LIST,
+  BNB_LIST,
+  BASE_LIST,
+  ZKSYNC_LIST,
 ]
 
 export const DEFAULT_LIST_OF_LISTS: string[] = [

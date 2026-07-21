@@ -19,6 +19,8 @@ export enum SupportedChainId {
 
   CELO = 42220,
   CELO_ALFAJORES = 44787,
+
+  ROBINHOOD = 4663,
 }
 
 export const CHAIN_IDS_TO_NAMES = {
@@ -35,6 +37,7 @@ export const CHAIN_IDS_TO_NAMES = {
   [SupportedChainId.ARBITRUM_RINKEBY]: 'arbitrum_rinkeby',
   [SupportedChainId.OPTIMISM]: 'optimism',
   [SupportedChainId.OPTIMISTIC_KOVAN]: 'optimistic_kovan',
+  [SupportedChainId.ROBINHOOD]: 'robinhood',
 }
 
 /**
@@ -90,6 +93,7 @@ export const L1_CHAIN_IDS = [
   SupportedChainId.POLYGON_MUMBAI,
   SupportedChainId.CELO,
   SupportedChainId.CELO_ALFAJORES,
+  SupportedChainId.ROBINHOOD,
 ] as const
 
 export type SupportedL1ChainId = typeof L1_CHAIN_IDS[number]

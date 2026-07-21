@@ -95,6 +95,14 @@ export const USDC_CELO_ALFAJORES = new Token(
   'USDC',
   'USD//C'
 )
+// Robinhood Chain has no native USDC; USDG (Global Dollar) is the canonical USD stablecoin used for pricing
+export const USDG_ROBINHOOD = new Token(
+  SupportedChainId.ROBINHOOD,
+  '0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168',
+  6,
+  'USDG',
+  'Global Dollar'
+)
 export const AMPL = new Token(
   SupportedChainId.MAINNET,
   '0xD46bA6D942050d489DBd938a2C909A5d5039A161',
@@ -137,6 +145,7 @@ export const USDC: { [chainId in SupportedChainId]: Token } = {
   [SupportedChainId.RINKEBY]: USDC_RINKEBY,
   [SupportedChainId.KOVAN]: USDC_KOVAN,
   [SupportedChainId.ROPSTEN]: USDC_ROPSTEN,
+  [SupportedChainId.ROBINHOOD]: USDG_ROBINHOOD,
 }
 export const DAI_POLYGON = new Token(
   SupportedChainId.POLYGON,
@@ -388,6 +397,13 @@ export const WRAPPED_NATIVE_CURRENCY: { [chainId: number]: Token | undefined } =
     'WMATIC',
     'Wrapped MATIC'
   ),
+  [SupportedChainId.ROBINHOOD]: new Token(
+    SupportedChainId.ROBINHOOD,
+    '0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73',
+    18,
+    'WETH',
+    'Wrapped Ether'
+  ),
 }
 
 export function isCelo(chainId: number): chainId is SupportedChainId.CELO | SupportedChainId.CELO_ALFAJORES {
@@ -470,5 +486,6 @@ export const TOKEN_SHORTHANDS: { [shorthand: string]: { [chainId in SupportedCha
     [SupportedChainId.RINKEBY]: USDC_RINKEBY.address,
     [SupportedChainId.KOVAN]: USDC_KOVAN.address,
     [SupportedChainId.ROPSTEN]: USDC_ROPSTEN.address,
+    [SupportedChainId.ROBINHOOD]: USDG_ROBINHOOD.address,
   },
 }

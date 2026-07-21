@@ -217,6 +217,18 @@ const CHAIN_INFO: ChainInfoMap = {
     nativeCurrency: { name: 'Celo', symbol: 'CELO', decimals: 18 },
     defaultListUrl: CELO_LIST,
   },
+  [SupportedChainId.ROBINHOOD]: {
+    networkType: NetworkType.L1,
+    blockWaitMsBeforeWarning: ms`10m`,
+    bridge: 'https://bridge.robinhood.com/',
+    docs: 'https://docs.robinhood.com/chain/',
+    explorer: 'https://robinhoodchain.blockscout.com/',
+    infoLink: 'https://info.uniswap.org/#/',
+    label: 'Robinhood',
+    logoUrl: ethereumLogoUrl,
+    nativeCurrency: { name: 'Ether', symbol: 'ETH', decimals: 18 },
+    color: '#00C805',
+  },
 }
 
 export function getChainInfo(chainId: SupportedL1ChainId): L1ChainInfo

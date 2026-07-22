@@ -8,6 +8,13 @@ const EXPLORER_HOSTNAMES: { [hostname: string]: true } = {
   'kovan-optimistic.etherscan.io': true,
   'rinkeby-explorer.arbitrum.io': true,
   'arbiscan.io': true,
+  'polygonscan.com': true,
+  'celoscan.io': true,
+  'bscscan.com': true,
+  'snowtrace.io': true,
+  'basescan.org': true,
+  'explorer.zksync.io': true,
+  'robinhoodchain.blockscout.com': true,
 }
 
 /**

@@ -10,7 +10,7 @@ import { SupportedChainId } from 'constants/chains'
 import Fortmatic from 'fortmatic'
 
 import UNISWAP_LOGO_URL from '../assets/svg/logo.svg'
-import { RPC_URLS } from '../constants/networks'
+import { NETWORK_RPC_URLS, RPC_URLS } from '../constants/networks'
 
 export enum ConnectionType {
   INJECTED = 'INJECTED',
@@ -32,7 +32,7 @@ function onError(error: Error) {
 }
 
 const [web3Network, web3NetworkHooks] = initializeConnector<Network>(
-  (actions) => new Network({ actions, urlMap: RPC_URLS, defaultChainId: 1 })
+  (actions) => new Network({ actions, urlMap: NETWORK_RPC_URLS, defaultChainId: 1 })
 )
 export const networkConnection: Connection = {
   connector: web3Network,

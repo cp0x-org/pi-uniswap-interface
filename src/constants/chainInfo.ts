@@ -11,7 +11,22 @@ import ms from 'ms.macro'
 import { colorsDark } from 'theme/colors'
 
 import { SupportedChainId, SupportedL1ChainId, SupportedL2ChainId } from './chains'
-import { ARBITRUM_LIST, CELO_LIST, OPTIMISM_LIST } from './lists'
+import {
+  ARBITRUM_LIST,
+  AVALANCHE_LIST,
+  BASE_LIST,
+  BNB_LIST,
+  CELO_LIST,
+  OPTIMISM_LIST,
+  UNI_LIST,
+  ZKSYNC_LIST,
+} from './lists'
+
+const AVALANCHE_LOGO_URL =
+  'https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/avalanchec/info/logo.png'
+const BNB_LOGO_URL = 'https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/smartchain/info/logo.png'
+const BASE_LOGO_URL = 'https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/base/info/logo.png'
+const ZKSYNC_LOGO_URL = 'https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/zksync/info/logo.png'
 
 export enum NetworkType {
   L1,
@@ -217,8 +232,68 @@ const CHAIN_INFO: ChainInfoMap = {
     nativeCurrency: { name: 'Celo', symbol: 'CELO', decimals: 18 },
     defaultListUrl: CELO_LIST,
   },
-  [SupportedChainId.ROBINHOOD]: {
+  [SupportedChainId.BNB]: {
     networkType: NetworkType.L1,
+    blockWaitMsBeforeWarning: ms`10m`,
+    bridge: 'https://www.bnbchain.org/en/bnb-chain-bridge',
+    docs: 'https://docs.bnbchain.org/',
+    explorer: 'https://bscscan.com/',
+    infoLink: 'https://info.uniswap.org/#/',
+    label: 'BNB Chain',
+    logoUrl: BNB_LOGO_URL,
+    circleLogoUrl: BNB_LOGO_URL,
+    nativeCurrency: { name: 'BNB', symbol: 'BNB', decimals: 18 },
+    defaultListUrl: BNB_LIST,
+    color: '#F0B90B',
+  },
+  [SupportedChainId.AVALANCHE]: {
+    networkType: NetworkType.L1,
+    blockWaitMsBeforeWarning: ms`10m`,
+    bridge: 'https://core.app/bridge/',
+    docs: 'https://build.avax.network/docs',
+    explorer: 'https://snowtrace.io/',
+    infoLink: 'https://info.uniswap.org/#/',
+    label: 'Avalanche',
+    logoUrl: AVALANCHE_LOGO_URL,
+    circleLogoUrl: AVALANCHE_LOGO_URL,
+    nativeCurrency: { name: 'Avalanche', symbol: 'AVAX', decimals: 18 },
+    defaultListUrl: AVALANCHE_LIST,
+    color: '#E84142',
+  },
+  [SupportedChainId.BASE]: {
+    networkType: NetworkType.L2,
+    blockWaitMsBeforeWarning: ms`10m`,
+    bridge: 'https://bridge.base.org/',
+    docs: 'https://docs.base.org/',
+    explorer: 'https://basescan.org/',
+    infoLink: 'https://info.uniswap.org/#/',
+    label: 'Base',
+    logoUrl: BASE_LOGO_URL,
+    circleLogoUrl: BASE_LOGO_URL,
+    statusPage: 'https://status.base.org/',
+    nativeCurrency: { name: 'Ether', symbol: 'ETH', decimals: 18 },
+    defaultListUrl: BASE_LIST,
+    color: '#0052FF',
+    backgroundColor: '#001A52',
+  },
+  [SupportedChainId.ZKSYNC]: {
+    networkType: NetworkType.L2,
+    blockWaitMsBeforeWarning: ms`10m`,
+    bridge: 'https://portal.zksync.io/bridge/',
+    docs: 'https://docs.zksync.io/',
+    explorer: 'https://explorer.zksync.io/',
+    infoLink: 'https://info.uniswap.org/#/',
+    label: 'zkSync Era',
+    logoUrl: ZKSYNC_LOGO_URL,
+    circleLogoUrl: ZKSYNC_LOGO_URL,
+    statusPage: 'https://status.zksync.io/',
+    nativeCurrency: { name: 'Ether', symbol: 'ETH', decimals: 18 },
+    defaultListUrl: ZKSYNC_LIST,
+    color: '#8C8DFC',
+    backgroundColor: '#14142B',
+  },
+  [SupportedChainId.ROBINHOOD]: {
+    networkType: NetworkType.L2,
     blockWaitMsBeforeWarning: ms`10m`,
     bridge: 'https://bridge.robinhood.com/',
     docs: 'https://docs.robinhood.com/chain/',
@@ -227,6 +302,7 @@ const CHAIN_INFO: ChainInfoMap = {
     label: 'Robinhood',
     logoUrl: ethereumLogoUrl,
     nativeCurrency: { name: 'Ether', symbol: 'ETH', decimals: 18 },
+    defaultListUrl: UNI_LIST,
     color: '#00C805',
   },
 }

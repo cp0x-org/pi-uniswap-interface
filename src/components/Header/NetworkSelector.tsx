@@ -187,6 +187,14 @@ const BridgeLabel = ({ chainId }: { chainId: SupportedChainId }) => {
     case SupportedChainId.CELO:
     case SupportedChainId.CELO_ALFAJORES:
       return <Trans>Portal Bridge</Trans>
+    case SupportedChainId.BNB:
+      return <Trans>BNB Chain Bridge</Trans>
+    case SupportedChainId.AVALANCHE:
+      return <Trans>Avalanche Bridge</Trans>
+    case SupportedChainId.BASE:
+      return <Trans>Base Bridge</Trans>
+    case SupportedChainId.ZKSYNC:
+      return <Trans>zkSync Bridge</Trans>
     default:
       return <Trans>Bridge</Trans>
   }
@@ -204,6 +212,16 @@ const ExplorerLabel = ({ chainId }: { chainId: SupportedChainId }) => {
       return <Trans>Polygonscan</Trans>
     case SupportedChainId.CELO:
     case SupportedChainId.CELO_ALFAJORES:
+      return <Trans>Blockscout</Trans>
+    case SupportedChainId.BNB:
+      return <Trans>BscScan</Trans>
+    case SupportedChainId.AVALANCHE:
+      return <Trans>Snowtrace</Trans>
+    case SupportedChainId.BASE:
+      return <Trans>BaseScan</Trans>
+    case SupportedChainId.ZKSYNC:
+      return <Trans>zkSync Explorer</Trans>
+    case SupportedChainId.ROBINHOOD:
       return <Trans>Blockscout</Trans>
     default:
       return <Trans>Etherscan</Trans>
@@ -278,6 +296,11 @@ const NETWORK_SELECTOR_CHAINS = [
   SupportedChainId.OPTIMISM,
   SupportedChainId.ARBITRUM_ONE,
   SupportedChainId.CELO,
+  SupportedChainId.BNB,
+  SupportedChainId.AVALANCHE,
+  SupportedChainId.BASE,
+  SupportedChainId.ZKSYNC,
+  SupportedChainId.ROBINHOOD,
 ]
 
 export default function NetworkSelector() {

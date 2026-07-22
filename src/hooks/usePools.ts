@@ -1,7 +1,6 @@
 import { Interface } from '@ethersproject/abi'
 import { BigintIsh, Currency, Token } from '@uniswap/sdk-core'
 import { abi as IUniswapV3PoolStateABI } from '@uniswap/v3-core/artifacts/contracts/interfaces/pool/IUniswapV3PoolState.sol/IUniswapV3PoolState.json'
-import { computePoolAddress } from '@uniswap/v3-sdk'
 import { FeeAmount, Pool } from '@uniswap/v3-sdk'
 import { useWeb3React } from '@web3-react/core'
 import JSBI from 'jsbi'
@@ -10,6 +9,7 @@ import { useMemo } from 'react'
 
 import { V3_CORE_FACTORY_ADDRESSES } from '../constants/addresses'
 import { IUniswapV3PoolStateInterface } from '../types/v3/IUniswapV3PoolState'
+import { computePoolAddress } from '../utils/computePoolAddress'
 
 const POOL_STATE_INTERFACE = new Interface(IUniswapV3PoolStateABI) as IUniswapV3PoolStateInterface
 
@@ -23,20 +23,21 @@ class PoolCache {
   private static pools: Pool[] = []
   private static addresses: { key: string; address: string }[] = []
 
-  static getPoolAddress(factoryAddress: string, tokenA: Token, tokenB: Token, fee: FeeAmount): string {
+  static getPoolAddress(chainId: number, factoryAddress: string, tokenA: Token, tokenB: Token, fee: FeeAmount): string {
     if (this.addresses.length > this.MAX_ENTRIES) {
       this.addresses = this.addresses.slice(0, this.MAX_ENTRIES / 2)
     }
 
     const { address: addressA } = tokenA
     const { address: addressB } = tokenB
-    const key = `${factoryAddress}:${addressA}:${addressB}:${fee.toString()}`
+    const key = `${chainId}:${factoryAddress}:${addressA}:${addressB}:${fee.toString()}`
     const found = this.addresses.find((address) => address.key === key)
     if (found) return found.address
 
     const address = {
       key,
       address: computePoolAddress({
+        chainId,
         factoryAddress,
         tokenA,
         tokenB,
@@ -107,7 +108,7 @@ export function usePools(
     const v3CoreFactoryAddress = chainId && V3_CORE_FACTORY_ADDRESSES[chainId]
     if (!v3CoreFactoryAddress) return new Array(poolTokens.length)
 
-    return poolTokens.map((value) => value && PoolCache.getPoolAddress(v3CoreFactoryAddress, ...value))
+    return poolTokens.map((value) => value && PoolCache.getPoolAddress(chainId, v3CoreFactoryAddress, ...value))
   }, [chainId, poolTokens])
 
   const slot0s = useMultipleContractSingleData(poolAddresses, POOL_STATE_INTERFACE, 'slot0')

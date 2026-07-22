@@ -19,7 +19,13 @@ function getBlocksPerFetchForChainId(chainId: number | undefined): number {
       return 15
     case SupportedChainId.CELO:
     case SupportedChainId.CELO_ALFAJORES:
+    case SupportedChainId.BNB:
+    case SupportedChainId.AVALANCHE:
+    case SupportedChainId.BASE:
+    case SupportedChainId.ZKSYNC:
       return 5
+    case SupportedChainId.ROBINHOOD:
+      return 25
     default:
       return 1
   }

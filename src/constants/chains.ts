@@ -20,6 +20,12 @@ export enum SupportedChainId {
   CELO = 42220,
   CELO_ALFAJORES = 44787,
 
+  BNB = 56,
+  AVALANCHE = 43114,
+
+  BASE = 8453,
+  ZKSYNC = 324,
+
   ROBINHOOD = 4663,
 }
 
@@ -37,6 +43,10 @@ export const CHAIN_IDS_TO_NAMES = {
   [SupportedChainId.ARBITRUM_RINKEBY]: 'arbitrum_rinkeby',
   [SupportedChainId.OPTIMISM]: 'optimism',
   [SupportedChainId.OPTIMISTIC_KOVAN]: 'optimistic_kovan',
+  [SupportedChainId.BNB]: 'bnb',
+  [SupportedChainId.AVALANCHE]: 'avalanche',
+  [SupportedChainId.BASE]: 'base',
+  [SupportedChainId.ZKSYNC]: 'zksync',
   [SupportedChainId.ROBINHOOD]: 'robinhood',
 }
 
@@ -66,7 +76,23 @@ export const UNSUPPORTED_V2POOL_CHAIN_IDS = [
   SupportedChainId.POLYGON,
   SupportedChainId.OPTIMISM,
   SupportedChainId.ARBITRUM_ONE,
+  SupportedChainId.BNB,
+  SupportedChainId.AVALANCHE,
+  SupportedChainId.BASE,
+  SupportedChainId.ZKSYNC,
+  SupportedChainId.ROBINHOOD,
 ]
+
+/** Networks whose current Uniswap deployment exposes QuoterV2 rather than QuoterV1. */
+export const QUOTER_V2_CHAIN_IDS = [
+  SupportedChainId.CELO,
+  SupportedChainId.CELO_ALFAJORES,
+  SupportedChainId.BNB,
+  SupportedChainId.AVALANCHE,
+  SupportedChainId.BASE,
+  SupportedChainId.ZKSYNC,
+  SupportedChainId.ROBINHOOD,
+] as const
 
 export const TESTNET_CHAIN_IDS = [
   SupportedChainId.ROPSTEN,
@@ -93,7 +119,8 @@ export const L1_CHAIN_IDS = [
   SupportedChainId.POLYGON_MUMBAI,
   SupportedChainId.CELO,
   SupportedChainId.CELO_ALFAJORES,
-  SupportedChainId.ROBINHOOD,
+  SupportedChainId.BNB,
+  SupportedChainId.AVALANCHE,
 ] as const
 
 export type SupportedL1ChainId = typeof L1_CHAIN_IDS[number]
@@ -107,6 +134,9 @@ export const L2_CHAIN_IDS = [
   SupportedChainId.ARBITRUM_RINKEBY,
   SupportedChainId.OPTIMISM,
   SupportedChainId.OPTIMISTIC_KOVAN,
+  SupportedChainId.BASE,
+  SupportedChainId.ZKSYNC,
+  SupportedChainId.ROBINHOOD,
 ] as const
 
 export type SupportedL2ChainId = typeof L2_CHAIN_IDS[number]

@@ -3,8 +3,6 @@ import { tickToPrice } from '@uniswap/v3-sdk'
 import { TickProcessed } from 'hooks/usePoolTickData'
 import JSBI from 'jsbi'
 
-import { Ticks } from '../graphql/AllV3TicksQuery'
-
 const PRICE_FIXED_DIGITS = 8
 
 // Computes the numSurroundingTicks above or below the active tick.
@@ -12,7 +10,7 @@ export default function computeSurroundingTicks(
   token0: Token,
   token1: Token,
   activeTickProcessed: TickProcessed,
-  sortedTickData: Ticks,
+  sortedTickData: readonly { tick: number | string; liquidityNet: JSBI | string }[],
   pivot: number,
   ascending: boolean
 ): TickProcessed[] {

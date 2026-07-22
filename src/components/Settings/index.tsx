@@ -3,6 +3,7 @@ import { t, Trans } from '@lingui/macro'
 import { Percent } from '@uniswap/sdk-core'
 import { useWeb3React } from '@web3-react/core'
 import { sendEvent } from 'components/analytics'
+import { isSupportedChain } from 'constants/chains'
 import { RedesignVariant, useRedesignFlag } from 'featureFlags/flags/redesign'
 import { isSupportedChainId } from 'lib/hooks/routing/clientSideSmartOrderRouter'
 import { useRef, useState } from 'react'
@@ -185,7 +186,10 @@ export default function SettingsTab({ placeholderSlippage }: { placeholderSlippa
         </ModalContentWrapper>
       </Modal>
       <StyledMenuButton
-        disabled={!isSupportedChainId(chainId)}
+        // Enable the gear on any interface-supported chain (incl. Robinhood). The Auto Router toggle
+        // inside still gates on isSupportedChainId (smart-order-router support) separately, so it stays
+        // hidden where the router isn't available — but slippage/deadline/expert-mode work everywhere.
+        disabled={!isSupportedChain(chainId)}
         onClick={toggle}
         id="open-settings-dialog-button"
         aria-label={t`Transaction Settings`}

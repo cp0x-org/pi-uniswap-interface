@@ -9,7 +9,7 @@ import {
 } from 'connection'
 import { getChainInfo } from 'constants/chainInfo'
 import { ALL_SUPPORTED_CHAIN_IDS, SupportedChainId } from 'constants/chains'
-import { RPC_URLS } from 'constants/networks'
+import { ROBINHOOD_FALLBACK_RPC_URL, RPC_URLS } from 'constants/networks'
 
 function getRpcUrls(chainId: SupportedChainId): [string] {
   switch (chainId) {
@@ -28,15 +28,23 @@ function getRpcUrls(chainId: SupportedChainId): [string] {
     case SupportedChainId.ARBITRUM_RINKEBY:
       return ['https://rinkeby.arbitrum.io/rpc']
     case SupportedChainId.POLYGON:
-      return ['https://polygon-rpc.com/']
+      return ['https://polygon-bor-rpc.publicnode.com']
     case SupportedChainId.POLYGON_MUMBAI:
       return ['https://rpc-endpoints.superfluid.dev/mumbai']
     case SupportedChainId.CELO:
       return ['https://forno.celo.org']
     case SupportedChainId.CELO_ALFAJORES:
       return ['https://alfajores-forno.celo-testnet.org']
+    case SupportedChainId.BNB:
+      return ['https://bsc-dataseed.binance.org']
+    case SupportedChainId.AVALANCHE:
+      return ['https://api.avax.network/ext/bc/C/rpc']
+    case SupportedChainId.BASE:
+      return ['https://mainnet.base.org']
+    case SupportedChainId.ZKSYNC:
+      return ['https://mainnet.era.zksync.io']
     case SupportedChainId.ROBINHOOD:
-      return ['https://rpc.mainnet.chain.robinhood.com']
+      return [ROBINHOOD_FALLBACK_RPC_URL]
     default:
   }
   // Our API-keyed URLs will fail security checks when used with external wallets.

@@ -26,9 +26,14 @@ import {
   SWISE,
   TRIBE,
   USDC_ARBITRUM,
+  USDC_AVALANCHE,
+  USDC_BASE,
+  USDC_BNB,
   USDC_MAINNET,
   USDC_OPTIMISM,
   USDC_POLYGON,
+  USDC_ZKSYNC,
+  USDG_ROBINHOOD,
   USDT,
   USDT_ARBITRUM_ONE,
   USDT_OPTIMISM,
@@ -86,6 +91,11 @@ export const BASES_TO_CHECK_TRADES_AGAINST: ChainTokenList = {
     WETH_POLYGON,
   ],
   [SupportedChainId.CELO]: [CUSD_CELO, CEUR_CELO, CMC02_CELO, PORTAL_USDC_CELO, PORTAL_ETH_CELO],
+  [SupportedChainId.BNB]: [...WRAPPED_NATIVE_CURRENCIES_ONLY[SupportedChainId.BNB], USDC_BNB],
+  [SupportedChainId.AVALANCHE]: [...WRAPPED_NATIVE_CURRENCIES_ONLY[SupportedChainId.AVALANCHE], USDC_AVALANCHE],
+  [SupportedChainId.BASE]: [...WRAPPED_NATIVE_CURRENCIES_ONLY[SupportedChainId.BASE], USDC_BASE],
+  [SupportedChainId.ZKSYNC]: [...WRAPPED_NATIVE_CURRENCIES_ONLY[SupportedChainId.ZKSYNC], USDC_ZKSYNC],
+  [SupportedChainId.ROBINHOOD]: [...WRAPPED_NATIVE_CURRENCIES_ONLY[SupportedChainId.ROBINHOOD], USDG_ROBINHOOD],
 }
 export const ADDITIONAL_BASES: { [chainId: number]: { [tokenAddress: string]: Token[] } } = {
   [SupportedChainId.MAINNET]: {
@@ -184,6 +194,31 @@ export const COMMON_BASES: ChainCurrencyList = {
     nativeOnChain(SupportedChainId.CELO_ALFAJORES),
     CUSD_CELO_ALFAJORES,
     CEUR_CELO_ALFAJORES,
+  ],
+  [SupportedChainId.BNB]: [
+    nativeOnChain(SupportedChainId.BNB),
+    USDC_BNB,
+    WRAPPED_NATIVE_CURRENCY[SupportedChainId.BNB] as Token,
+  ],
+  [SupportedChainId.AVALANCHE]: [
+    nativeOnChain(SupportedChainId.AVALANCHE),
+    USDC_AVALANCHE,
+    WRAPPED_NATIVE_CURRENCY[SupportedChainId.AVALANCHE] as Token,
+  ],
+  [SupportedChainId.BASE]: [
+    nativeOnChain(SupportedChainId.BASE),
+    USDC_BASE,
+    WRAPPED_NATIVE_CURRENCY[SupportedChainId.BASE] as Token,
+  ],
+  [SupportedChainId.ZKSYNC]: [
+    nativeOnChain(SupportedChainId.ZKSYNC),
+    USDC_ZKSYNC,
+    WRAPPED_NATIVE_CURRENCY[SupportedChainId.ZKSYNC] as Token,
+  ],
+  [SupportedChainId.ROBINHOOD]: [
+    nativeOnChain(SupportedChainId.ROBINHOOD),
+    USDG_ROBINHOOD,
+    WRAPPED_NATIVE_CURRENCY[SupportedChainId.ROBINHOOD] as Token,
   ],
 }
 

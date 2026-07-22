@@ -1,17 +1,38 @@
 import { getVersionUpgrade, minVersionBump, VersionUpgrade } from '@uniswap/token-lists'
 import { useWeb3React } from '@web3-react/core'
 import { SupportedChainId } from 'constants/chains'
-import { ARBITRUM_LIST, CELO_LIST, OPTIMISM_LIST, UNSUPPORTED_LIST_URLS } from 'constants/lists'
+import {
+  ARBITRUM_LIST,
+  AVALANCHE_LIST,
+  BASE_LIST,
+  BNB_LIST,
+  CELO_LIST,
+  OPTIMISM_LIST,
+  UNSUPPORTED_LIST_URLS,
+  ZKSYNC_LIST,
+} from 'constants/lists'
 import useInterval from 'lib/hooks/useInterval'
 import { useCallback, useEffect } from 'react'
 import { useAppDispatch } from 'state/hooks'
 import { useAllLists } from 'state/lists/hooks'
 
-import { isCelo } from '../../constants/tokens'
 import { useFetchListCallback } from '../../hooks/useFetchListCallback'
 import useIsWindowVisible from '../../hooks/useIsWindowVisible'
 import { acceptListUpdate, enableList } from './actions'
 import { useActiveListUrls } from './hooks'
+
+const DEFAULT_LIST_BY_CHAIN_ID: Partial<Record<SupportedChainId, string>> = {
+  [SupportedChainId.OPTIMISM]: OPTIMISM_LIST,
+  [SupportedChainId.OPTIMISTIC_KOVAN]: OPTIMISM_LIST,
+  [SupportedChainId.ARBITRUM_ONE]: ARBITRUM_LIST,
+  [SupportedChainId.ARBITRUM_RINKEBY]: ARBITRUM_LIST,
+  [SupportedChainId.CELO]: CELO_LIST,
+  [SupportedChainId.CELO_ALFAJORES]: CELO_LIST,
+  [SupportedChainId.BNB]: BNB_LIST,
+  [SupportedChainId.AVALANCHE]: AVALANCHE_LIST,
+  [SupportedChainId.BASE]: BASE_LIST,
+  [SupportedChainId.ZKSYNC]: ZKSYNC_LIST,
+}
 
 export default function Updater(): null {
   const { chainId, provider } = useWeb3React()
@@ -31,15 +52,8 @@ export default function Updater(): null {
   }, [fetchList, isWindowVisible, lists])
 
   useEffect(() => {
-    if (chainId && [SupportedChainId.OPTIMISM, SupportedChainId.OPTIMISTIC_KOVAN].includes(chainId)) {
-      dispatch(enableList(OPTIMISM_LIST))
-    }
-    if (chainId && [SupportedChainId.ARBITRUM_ONE, SupportedChainId.ARBITRUM_RINKEBY].includes(chainId)) {
-      dispatch(enableList(ARBITRUM_LIST))
-    }
-    if (chainId && isCelo(chainId)) {
-      dispatch(enableList(CELO_LIST))
-    }
+    const defaultListUrl = chainId ? DEFAULT_LIST_BY_CHAIN_ID[chainId as SupportedChainId] : undefined
+    if (defaultListUrl) dispatch(enableList(defaultListUrl))
   }, [chainId, dispatch])
   // fetch all lists every 10 minutes, but only after we initialize provider
   useInterval(fetchAllListsCallback, provider ? 1000 * 60 * 10 : null)

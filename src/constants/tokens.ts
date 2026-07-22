@@ -95,6 +95,34 @@ export const USDC_CELO_ALFAJORES = new Token(
   'USDC',
   'USD//C'
 )
+export const USDC_BNB = new Token(
+  SupportedChainId.BNB,
+  '0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d',
+  18,
+  'USDC',
+  'USDCoin'
+)
+export const USDC_AVALANCHE = new Token(
+  SupportedChainId.AVALANCHE,
+  '0xB97EF9Ef8734C71904D8002F8b6Bc66Dd9c48a6E',
+  6,
+  'USDC',
+  'USD Coin'
+)
+export const USDC_BASE = new Token(
+  SupportedChainId.BASE,
+  '0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913',
+  6,
+  'USDC',
+  'USD Coin'
+)
+export const USDC_ZKSYNC = new Token(
+  SupportedChainId.ZKSYNC,
+  '0x3355df6D4c9C3035724Fd0e3914dE96A5a83aaf4',
+  6,
+  'USDC',
+  'USD Coin Bridged'
+)
 // Robinhood Chain has no native USDC; USDG (Global Dollar) is the canonical USD stablecoin used for pricing
 export const USDG_ROBINHOOD = new Token(
   SupportedChainId.ROBINHOOD,
@@ -141,6 +169,10 @@ export const USDC: { [chainId in SupportedChainId]: Token } = {
   [SupportedChainId.POLYGON_MUMBAI]: USDC_POLYGON_MUMBAI,
   [SupportedChainId.CELO]: PORTAL_USDC_CELO,
   [SupportedChainId.CELO_ALFAJORES]: USDC_CELO_ALFAJORES,
+  [SupportedChainId.BNB]: USDC_BNB,
+  [SupportedChainId.AVALANCHE]: USDC_AVALANCHE,
+  [SupportedChainId.BASE]: USDC_BASE,
+  [SupportedChainId.ZKSYNC]: USDC_ZKSYNC,
   [SupportedChainId.GOERLI]: USDC_GOERLI,
   [SupportedChainId.RINKEBY]: USDC_RINKEBY,
   [SupportedChainId.KOVAN]: USDC_KOVAN,
@@ -397,6 +429,34 @@ export const WRAPPED_NATIVE_CURRENCY: { [chainId: number]: Token | undefined } =
     'WMATIC',
     'Wrapped MATIC'
   ),
+  [SupportedChainId.BNB]: new Token(
+    SupportedChainId.BNB,
+    '0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c',
+    18,
+    'WBNB',
+    'Wrapped BNB'
+  ),
+  [SupportedChainId.AVALANCHE]: new Token(
+    SupportedChainId.AVALANCHE,
+    '0xB31f66AA3C1e785363F0875A1B74E27b85FD66c7',
+    18,
+    'WAVAX',
+    'Wrapped AVAX'
+  ),
+  [SupportedChainId.BASE]: new Token(
+    SupportedChainId.BASE,
+    '0x4200000000000000000000000000000000000006',
+    18,
+    'WETH',
+    'Wrapped Ether'
+  ),
+  [SupportedChainId.ZKSYNC]: new Token(
+    SupportedChainId.ZKSYNC,
+    '0x5AEa5775959fBC2557Cc8789bC1bf90A239D9a91',
+    18,
+    'WETH',
+    'Wrapped Ether'
+  ),
   [SupportedChainId.ROBINHOOD]: new Token(
     SupportedChainId.ROBINHOOD,
     '0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73',
@@ -421,25 +481,26 @@ function getCeloNativeCurrency(chainId: number) {
   }
 }
 
-function isMatic(chainId: number): chainId is SupportedChainId.POLYGON | SupportedChainId.POLYGON_MUMBAI {
-  return chainId === SupportedChainId.POLYGON_MUMBAI || chainId === SupportedChainId.POLYGON
+const NATIVE_CURRENCY_INFO: { [chainId: number]: { symbol: string; name: string } } = {
+  [SupportedChainId.POLYGON]: { symbol: 'MATIC', name: 'Polygon Matic' },
+  [SupportedChainId.POLYGON_MUMBAI]: { symbol: 'MATIC', name: 'Polygon Matic' },
+  [SupportedChainId.BNB]: { symbol: 'BNB', name: 'BNB' },
+  [SupportedChainId.AVALANCHE]: { symbol: 'AVAX', name: 'Avalanche' },
 }
 
-class MaticNativeCurrency extends NativeCurrency {
+class ExtendedNativeCurrency extends NativeCurrency {
   equals(other: Currency): boolean {
     return other.isNative && other.chainId === this.chainId
   }
 
   get wrapped(): Token {
-    if (!isMatic(this.chainId)) throw new Error('Not matic')
     const wrapped = WRAPPED_NATIVE_CURRENCY[this.chainId]
     invariant(wrapped instanceof Token)
     return wrapped
   }
 
-  public constructor(chainId: number) {
-    if (!isMatic(chainId)) throw new Error('Not matic')
-    super(chainId, 18, 'MATIC', 'Polygon Matic')
+  public constructor(chainId: number, symbol: string, name: string) {
+    super(chainId, 18, symbol, name)
   }
 }
 
@@ -461,8 +522,9 @@ const cachedNativeCurrency: { [chainId: number]: NativeCurrency | Token } = {}
 export function nativeOnChain(chainId: number): NativeCurrency | Token {
   if (cachedNativeCurrency[chainId]) return cachedNativeCurrency[chainId]
   let nativeCurrency: NativeCurrency | Token
-  if (isMatic(chainId)) {
-    nativeCurrency = new MaticNativeCurrency(chainId)
+  const nativeCurrencyInfo = NATIVE_CURRENCY_INFO[chainId]
+  if (nativeCurrencyInfo) {
+    nativeCurrency = new ExtendedNativeCurrency(chainId, nativeCurrencyInfo.symbol, nativeCurrencyInfo.name)
   } else if (isCelo(chainId)) {
     nativeCurrency = getCeloNativeCurrency(chainId)
   } else {
@@ -482,6 +544,10 @@ export const TOKEN_SHORTHANDS: { [shorthand: string]: { [chainId in SupportedCha
     [SupportedChainId.POLYGON_MUMBAI]: USDC_POLYGON_MUMBAI.address,
     [SupportedChainId.CELO]: PORTAL_USDC_CELO.address,
     [SupportedChainId.CELO_ALFAJORES]: PORTAL_USDC_CELO.address,
+    [SupportedChainId.BNB]: USDC_BNB.address,
+    [SupportedChainId.AVALANCHE]: USDC_AVALANCHE.address,
+    [SupportedChainId.BASE]: USDC_BASE.address,
+    [SupportedChainId.ZKSYNC]: USDC_ZKSYNC.address,
     [SupportedChainId.GOERLI]: USDC_GOERLI.address,
     [SupportedChainId.RINKEBY]: USDC_RINKEBY.address,
     [SupportedChainId.KOVAN]: USDC_KOVAN.address,

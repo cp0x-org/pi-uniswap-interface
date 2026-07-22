@@ -11,6 +11,10 @@ import { isCelo, nativeOnChain } from '../../constants/tokens'
 
 type Network = 'ethereum' | 'arbitrum' | 'optimism' | 'polygon'
 
+const AVALANCHE_LOGO_URL =
+  'https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/avalanchec/info/logo.png'
+const BNB_LOGO_URL = 'https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/smartchain/info/logo.png'
+
 function chainIdToNetworkName(networkId: SupportedChainId): Network {
   switch (networkId) {
     case SupportedChainId.MAINNET:
@@ -34,6 +38,10 @@ export function getNativeLogoURI(chainId: SupportedChainId = SupportedChainId.MA
     case SupportedChainId.CELO:
     case SupportedChainId.CELO_ALFAJORES:
       return CeloLogo
+    case SupportedChainId.BNB:
+      return BNB_LOGO_URL
+    case SupportedChainId.AVALANCHE:
+      return AVALANCHE_LOGO_URL
     default:
       return EthereumLogo
   }

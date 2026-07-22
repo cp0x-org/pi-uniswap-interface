@@ -50,6 +50,11 @@ const NETWORK_SELECTOR_CHAINS = [
   SupportedChainId.OPTIMISM,
   SupportedChainId.ARBITRUM_ONE,
   SupportedChainId.CELO,
+  SupportedChainId.BNB,
+  SupportedChainId.AVALANCHE,
+  SupportedChainId.BASE,
+  SupportedChainId.ZKSYNC,
+  SupportedChainId.ROBINHOOD,
 ]
 
 interface ChainSwitcherProps {

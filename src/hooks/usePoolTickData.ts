@@ -1,13 +1,14 @@
 import { Currency } from '@uniswap/sdk-core'
-import { FeeAmount, nearestUsableTick, Pool, TICK_SPACINGS, tickToPrice } from '@uniswap/v3-sdk'
+import { FeeAmount, nearestUsableTick, TICK_SPACINGS, tickToPrice } from '@uniswap/v3-sdk'
 import { useWeb3React } from '@web3-react/core'
 import { SupportedChainId } from 'constants/chains'
 import { ZERO_ADDRESS } from 'constants/misc'
-import useAllV3TicksQuery, { TickData } from 'graphql/AllV3TicksQuery'
+import useAllV3TicksQuery from 'graphql/AllV3TicksQuery'
 import JSBI from 'jsbi'
 import { useSingleContractMultipleData } from 'lib/hooks/multicall'
 import ms from 'ms.macro'
 import { useEffect, useMemo, useState } from 'react'
+import { computePoolAddress } from 'utils/computePoolAddress'
 import computeSurroundingTicks from 'utils/computeSurroundingTicks'
 
 import { V3_CORE_FACTORY_ADDRESSES } from '../constants/addresses'
@@ -15,7 +16,15 @@ import { useTickLens } from './useContract'
 import { PoolState, usePool } from './usePools'
 
 const PRICE_FIXED_DIGITS = 8
-const CHAIN_IDS_MISSING_SUBGRAPH_DATA = [SupportedChainId.ARBITRUM_ONE, SupportedChainId.ARBITRUM_RINKEBY]
+const CHAIN_IDS_MISSING_SUBGRAPH_DATA = [
+  SupportedChainId.ARBITRUM_ONE,
+  SupportedChainId.ARBITRUM_RINKEBY,
+  SupportedChainId.BNB,
+  SupportedChainId.AVALANCHE,
+  SupportedChainId.BASE,
+  SupportedChainId.ZKSYNC,
+  SupportedChainId.ROBINHOOD,
+]
 
 // Tick with fields parsed to JSBIs, and active liquidity computed.
 export interface TickProcessed {
@@ -32,6 +41,14 @@ const getActiveTick = (tickCurrent: number | undefined, feeAmount: FeeAmount | u
 
 const bitmapIndex = (tick: number, tickSpacing: number) => {
   return Math.floor(tick / tickSpacing / 256)
+}
+
+export interface TickData {
+  tick: number | string
+  liquidityNet: JSBI | string
+  liquidityGross?: JSBI | string
+  price0?: string
+  price1?: string
 }
 
 function useTicksFromTickLens(
@@ -52,14 +69,19 @@ function useTicksFromTickLens(
   const { chainId } = useWeb3React()
 
   const poolAddress =
-    currencyA && currencyB && feeAmount && poolState === PoolState.EXISTS
-      ? Pool.getAddress(
-          currencyA?.wrapped,
-          currencyB?.wrapped,
-          feeAmount,
-          undefined,
-          chainId ? V3_CORE_FACTORY_ADDRESSES[chainId] : undefined
-        )
+    currencyA &&
+    currencyB &&
+    feeAmount &&
+    poolState === PoolState.EXISTS &&
+    chainId &&
+    V3_CORE_FACTORY_ADDRESSES[chainId]
+      ? computePoolAddress({
+          chainId,
+          factoryAddress: V3_CORE_FACTORY_ADDRESSES[chainId],
+          tokenA: currencyA.wrapped,
+          tokenB: currencyB.wrapped,
+          fee: feeAmount,
+        })
       : undefined
 
   // it is also possible to grab all tick data but it is extremely slow
@@ -127,7 +149,7 @@ function useTicksFromTickLens(
   // return the latest synced tickData even if we are still loading the newest data
   useEffect(() => {
     if (!IsSyncing && !isLoading && !isError && isValid) {
-      setTickDataLatestSynced(tickData.sort((a, b) => a.tick - b.tick))
+      setTickDataLatestSynced(tickData.sort((a, b) => Number(a.tick) - Number(b.tick)))
     }
   }, [isError, isLoading, IsSyncing, tickData, isValid])
 
@@ -144,14 +166,14 @@ function useTicksFromSubgraph(
 ) {
   const { chainId } = useWeb3React()
   const poolAddress =
-    currencyA && currencyB && feeAmount
-      ? Pool.getAddress(
-          currencyA?.wrapped,
-          currencyB?.wrapped,
-          feeAmount,
-          undefined,
-          chainId ? V3_CORE_FACTORY_ADDRESSES[chainId] : undefined
-        )
+    currencyA && currencyB && feeAmount && chainId && V3_CORE_FACTORY_ADDRESSES[chainId]
+      ? computePoolAddress({
+          chainId,
+          factoryAddress: V3_CORE_FACTORY_ADDRESSES[chainId],
+          tokenA: currencyA.wrapped,
+          tokenB: currencyB.wrapped,
+          fee: feeAmount,
+        })
       : undefined
 
   return useAllV3TicksQuery(poolAddress, 0, ms`30s`)

@@ -9,7 +9,8 @@ import { transformSwapRouteToGetQuoteResult } from 'utils/transformSwapRouteToGe
 
 export function toSupportedChainId(chainId: ChainId): SupportedChainId | undefined {
   const numericChainId: number = chainId
-  if (SupportedChainId[numericChainId]) return numericChainId
+  // This interface can support more networks than the pinned smart-order-router package knows about.
+  if (SupportedChainId[numericChainId] && ChainId[numericChainId]) return numericChainId
   return undefined
 }
 export function isSupportedChainId(chainId: ChainId | undefined): boolean {

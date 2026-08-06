@@ -1,0 +1,2753 @@
+{
+  "name": "Robinhood",
+  "timestamp": "2026-07-23T22:41:05.566Z",
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "tags": {},
+  "keywords": [
+    "robinhood",
+    "default"
+  ],
+  "tokens": [
+    {
+      "chainId": 4663,
+      "address": "0x5d3a1Ff2b6BAb83b63cd9AD0787074081a52ef34",
+      "name": "Ethena USDe",
+      "symbol": "USDE",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+      "name": "Global Dollar",
+      "symbol": "USDG",
+      "decimals": 6
+    },
+    {
+      "chainId": 4663,
+      "address": "0xc6911796042b15d7Fa4F6CDe69e245DdCd3d9c31",
+      "name": "Virtuals Protocol",
+      "symbol": "VIRTUAL",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x40858070814a57FdF33a613ae84fE0a8b4a874f7",
+      "name": "syrupUSDG",
+      "symbol": "SYRUPUSDG",
+      "decimals": 6
+    },
+    {
+      "chainId": 4663,
+      "address": "0x241F3Caad03Db31137F641beF005A32176530024",
+      "name": "Non-Playable Coin",
+      "symbol": "NPC",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x0830A9Dd26a04e959657AB6788d45f5725590c32",
+      "name": "Degen",
+      "symbol": "DEGEN",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x5A283986B204326344A1cC04b52b37f1af54Ef72",
+      "name": "Cash Dog in Hood",
+      "symbol": "CASHDOG",
+      "decimals": 9
+    },
+    {
+      "chainId": 4663,
+      "address": "0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73",
+      "name": "WETH",
+      "symbol": "WETH",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x020bfC650A365f8BB26819deAAbF3E21291018b4",
+      "name": "Cash Cat",
+      "symbol": "CASHCAT",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x178E54df3D091EE4D0B2534742eF9e3692b76526",
+      "name": "BankrCoin",
+      "symbol": "BNKR",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x57C0E45cB534413D1C20A4240955d6bB250BB4F1",
+      "name": "up",
+      "symbol": "UP",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x39dBED3a2bd333467115dE45665cC57F813C4571",
+      "name": "Pons",
+      "symbol": "PONS",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xF8BC08092C06dB6148114DCf82AF881F1085f92b",
+      "name": "Sherwood Protocol",
+      "symbol": "WOOD",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xE170dC96ca10103E0D4C5d9293C5A3A72Ee365a5",
+      "name": "Little John",
+      "symbol": "JOHN",
+      "decimals": 9
+    },
+    {
+      "chainId": 4663,
+      "address": "0x45242320DBB855EeA8Fd36804C6487E10E97FCF9",
+      "name": "TENDIES",
+      "symbol": "TENDIES",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xE77d354898A44808ff3999947002785CD727BEd5",
+      "name": "saffron.finance",
+      "symbol": "SFI",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x56910D4409F3a0C78C64DD8D0545FF0705389870",
+      "name": "The Index",
+      "symbol": "INDEX",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xF82119ebd01eb6AB67105C9536A713D61a25cf9f",
+      "name": "heyAura",
+      "symbol": "ADX",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xe934e36A439C94017B64a3FecE66AF12099aBF50",
+      "name": "StonkBroker",
+      "symbol": "STONKBROKER",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x9727B500AC8726C716f018E5D3Ca871481245065",
+      "name": "Ansem Cat",
+      "symbol": "ANSEMCAT",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x8Ff92566f2e81BDd68EDfAa8cde73942A723796b",
+      "name": "ProjectVex",
+      "symbol": "VEX",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x62C71cd34a52c30d894419CBcc55Db2aFA8032eA",
+      "name": "YOLO",
+      "symbol": "YOLO",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xB47f4702DEB124cb4eB6286bE83c9d84277C6239",
+      "name": "Karma by Virtuals",
+      "symbol": "KARMA",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xf2915d1e3C1B0c769d0c756Ec43F1c1f6c99cD03",
+      "name": "Arrow",
+      "symbol": "ARROW",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x65b445518B1AD0d9C597731494f5bD2991b7EC08",
+      "name": "ClawBank",
+      "symbol": "ClawBank",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x8d4dFaaA4198b6486E0293Fec914C2B6a821D4DC",
+      "name": "Kitsu",
+      "symbol": "KITSU",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xD7321801CAae694090694Ff55A9323139F043B88",
+      "name": "The Juggernaut",
+      "symbol": "JUGGERNAUT",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xbfc3a980B78B007eF0CDe9625E52dbB66c51A1A7",
+      "name": "HOLD",
+      "symbol": "EARN",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xA80eb66b3E0CF66ccB46f8b8C9e7ff5803eEb820",
+      "name": "Wen Lambo",
+      "symbol": "WEN",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xf44702b17d9abD53815F703e772F35E9c71A53af",
+      "name": "RAXOL",
+      "symbol": "RAXOL",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x2103faA9D1762e27a716C61718b3aCf3Ec1F9bf1",
+      "name": "Robin Hood",
+      "symbol": "FOX",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xE49A1C3033EcC6b804bc423021D3F71F1A3e0F9B",
+      "name": "RobinWifHat",
+      "symbol": "WIF",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xe8fB470E0685437d7739BD2AacBA60b228800335",
+      "name": "Throbbin",
+      "symbol": "THROBBIN",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xF444F3C77C77a33F7c8d8fcab8a1E88aFb843dA5",
+      "name": "The Great Squeeze",
+      "symbol": "SQUEEZE",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x77581054581B9c525E7dd7a0155DE43867532d03",
+      "name": "WISHBONE",
+      "symbol": "WISHBONE",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xF0568863195770965a6D8abb0aa87F4314b80320",
+      "name": "SLIPPY",
+      "symbol": "SLIPPY",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x8ECEA3d0E648DB646d824AA51EedeB16aC3d6878",
+      "name": "wire bot",
+      "symbol": "WIRE",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xDB87393727b666c43f5aecB03d8B419bA54D9b03",
+      "name": "Swole Doge",
+      "symbol": "SWOGE",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x727701F88f09Fed71eb217Bcea88b3F314CF7079",
+      "name": "GRID by Virtuals",
+      "symbol": "GRID",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x01637b14B7378B99dE75A64d50656d98488D9a4d",
+      "name": "Lady Marian",
+      "symbol": "MARIAN",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xbf72347bacEfE747Eaf48b8A66E38BABad3020A0",
+      "name": "Stonks",
+      "symbol": "STONKS",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x8e62F281f282686fCa6dCB39288069a93fC23F1c",
+      "name": "Hoodrat",
+      "symbol": "HOODRAT",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xC72c01AAB5f5678dc1d6f5C6d2B417d91D402Ba3",
+      "name": "HOODIE",
+      "symbol": "HOODIE",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xa3054F28c48b387D4825Be8f3b79eD161ABC5405",
+      "name": "Wrapped BESC",
+      "symbol": "WBESC",
+      "decimals": 9
+    },
+    {
+      "chainId": 4663,
+      "address": "0xf202dE51BB42A0073948b0971707D14C54Ef5F44",
+      "name": "Peeps",
+      "symbol": "PEEPS",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x51b57D1157975756C156EE28E3E167718792B665",
+      "name": "The Little Guy",
+      "symbol": "GUY",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x7541872e32Bb529d7FF11D6C59832269ce33a6FF",
+      "name": "MONVERA by Virtuals",
+      "symbol": "MONVERA",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xaF4C10fEf50059d1e3E8aB1C80E46DB6A76098B4",
+      "name": "Bowyer App by Virtuals",
+      "symbol": "BOWYER",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x0e8720B8cD84F95b4b6696adbFA8063c4B8B94F2",
+      "name": "Buy Button",
+      "symbol": "BUY",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x7FE995a80075dF3Dc8Ae11A9b82c7FE4202CD87f",
+      "name": "Thinking Cat",
+      "symbol": "HMM",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x01397109534e47d3742e794D3a610fA1C3158888",
+      "name": "NINEHOOD",
+      "symbol": "NINEHOOD",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x31BE8f7485e36928C9De86566c62da82d4B6BF81",
+      "name": "The Green Bull",
+      "symbol": "VLAD",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x75C8258eAa6d0f94b82951194191cA3efB0bCBe2",
+      "name": "meow",
+      "symbol": "MEOW",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x3746a5ebCA295Dee695dd1bcba50A8626Df3099C",
+      "name": "Humanoid Network",
+      "symbol": "HAN",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xEafA804083A4886a9460b5B19557334A652bEBa8",
+      "name": "Naven Network",
+      "symbol": "NAVEN",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x17bb0C898254406b1Ea2e8E99B0C263e26c9E4a4",
+      "name": "Dog In Hood",
+      "symbol": "DIH",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x7817C85e4390Bc83A58A47A71f0A5FA83a4e16D4",
+      "name": "The Office Dog",
+      "symbol": "YORK",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x43E7Cb9984aD95aA808ac21998cc8D5f909e47aF",
+      "name": "Vimen by Virtuals",
+      "symbol": "VIM",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xdcc34bdD5D3C30237303b95D2F59cc29437b5c74",
+      "name": "Copper pot of wealth",
+      "symbol": "COOKWARE",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xA3B9120593C93169E36A0CDea1324584B745E03f",
+      "name": "Starecat",
+      "symbol": "HELIA",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x880B852316d430741C5B693AA53f22871e42eE77",
+      "name": "novara",
+      "symbol": "NVR",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x1aBf16f660CCbAa22CE8646deB1B63635D582228",
+      "name": "Fonz on Pons",
+      "symbol": "FONZ",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xc79D46D716B33b463b3A6574d6eE26009aBF4E9a",
+      "name": "Bycocket",
+      "symbol": "BYCOCKET",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x84b7515081A7Ac5adc26179b77A8B18A8c6725C0",
+      "name": "Mintly",
+      "symbol": "MLY",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xF4C450c1570C2DBda91DE1Ed2E39995a15028c97",
+      "name": "Diamond Hands",
+      "symbol": "HODL",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xE44951407D2ed8E73dce4b7002908732BC0d0bC3",
+      "name": "Kindra by virtuals",
+      "symbol": "KINDRA",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x2355431b83B1A8E40172D099d90243D8D666b56B",
+      "name": "Vibing Cat",
+      "symbol": "VIBECAT",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x6eDA83Fc299C10d474068A7E69771c809Bcbbba3",
+      "name": "AgentOS",
+      "symbol": "AGENTOS",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x2Ea05472e1b7289004e5A1F6D959f6F2F3a6fecB",
+      "name": "Pepe Community",
+      "symbol": "PEPE",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x8f100e99dDF699320724e37Cb866770381d47382",
+      "name": "Robinhood",
+      "symbol": "ROBINHOOD",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xBeC416aC3e36A8CA0571cEf5a104EDAeF2a31A89",
+      "name": "wrkr by Virtuals",
+      "symbol": "WRKR",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xD8d1C08A8bA4fc64BAC744f74290B89ADcb6Bf25",
+      "name": "watch it grow",
+      "symbol": "SEEDCOIN",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xA2718f80f1FE0CdeC69c9023ee006807dD487a8c",
+      "name": "YOINK",
+      "symbol": "YOINK",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x7168563B0E70124f0C7c0cF2F13a8D1861BAf4A5",
+      "name": "Backed",
+      "symbol": "BACKED",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x41F41F7B849A25e027876c485544c8088f447A11",
+      "name": "Catcoin",
+      "symbol": "CATCOIN",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x40e836F547653691B74C0d68fFf60beFE36CB024",
+      "name": "Family coin",
+      "symbol": "FAMILY",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xd4052415613B34Af236024B895574c467f65b6dD",
+      "name": "4663",
+      "symbol": "4663",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xC35968C7F5475bb03a43C7382526F4118E01C0de",
+      "name": "Robinvista",
+      "symbol": "VISTA",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x5788116f4Fe1820bf499C26FC7203630BF2d020f",
+      "name": "Hood Morning",
+      "symbol": "HM",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x84F210f9fa42613E5F5bC89EE4978AfBd1e90F11",
+      "name": "ROB",
+      "symbol": "ROB",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x26c7121e41e779327Adbd5682646dC5deb764539",
+      "name": "HIVE",
+      "symbol": "HIVE",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x5266eeafF092D6136AB63D18B975A60a0Cc0C8f7",
+      "name": "Robinhood Pepe",
+      "symbol": "REPE",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x96765066f6a040a21EB027167D2315B707c82633",
+      "name": "Ravenhood",
+      "symbol": "RVH",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x0172fD20b8E89CB577a6EDd3B800EE7b2a5B00c1",
+      "name": "Stargazer AI",
+      "symbol": "STAR",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xC9E7C34fa156a235e8B8601171a543bc9c84a1B9",
+      "name": "tamPons",
+      "symbol": "TAMPONS",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xac0F333bBEBB62B6d16322650641Bd5eF2B849e5",
+      "name": "SHIBCAT",
+      "symbol": "SHIBCAT",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x3450598e419aBB5609f60e4B2Fda127ff0897777",
+      "name": "Fletch Finance",
+      "symbol": "FLETCH",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x1e0AAaf3FdB5C0de3574d215e7081177Ec0F96a3",
+      "name": "AI PIN",
+      "symbol": "AI",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x26C41B10527DE2Dc870fa5C9D5f4A8dBAA966cDf",
+      "name": "Privacy Hood by Virtuals",
+      "symbol": "PHOOD",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xFe2112b4569D3a131E7964dCF45c155d7907534e",
+      "name": "Pooch",
+      "symbol": "POOCH",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x4C9D9527c4E3Cf9FAF70f0df8429d2ccED157492",
+      "name": "Dumb Money",
+      "symbol": "DUMBMONEY",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x56A98Db16Cf501b686c14BA00a5DeC02E87083FA",
+      "name": "Robinfun",
+      "symbol": "ROBINFUN",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x38bb87Cf3E7344A82be7CD671c191f015b97eEe6",
+      "name": "SANTAHOOD",
+      "symbol": "SANTACOIN",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xCF8B02128d2803b3dF114E277094cC1096294b5C",
+      "name": "CRASH CAT",
+      "symbol": "CRASHCAT",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xf314AEDeAaDCB02F33a13Eae471Fe06D13AA7777",
+      "name": "Retirement plan",
+      "symbol": "401K",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xE59e2953334cc1664181976D79C4b5d39eAb7777",
+      "name": "PACKS",
+      "symbol": "PACKS",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x23f88eda2B24A0D45d4C3e2AD05edFf30f860697",
+      "name": "Leavehood",
+      "symbol": "LEAVE",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x6689aB375AaaA9Aed78aAABa2e8edcC547478Cf1",
+      "name": "Kaleido",
+      "symbol": "KALEIDO",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x49a947189125330f1658C65cE30882956Bc9DbDA",
+      "name": "rwog",
+      "symbol": "RWOG",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xb66D83f0a7EAE1beD80Df1E049a5D6AEFa90eb66",
+      "name": "DoOnlyGoodEveryday",
+      "symbol": "DOGE",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x66CEF844f82a461444621F1fCb53efA9ed6DeE18",
+      "name": "Vled Tenov",
+      "symbol": "TENOV",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xA737dF5De18E3AA6b0bf8C2e9846Ed699F6f2AEB",
+      "name": "PONSTAR",
+      "symbol": "PONSTAR",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x5f18b02B8320Ef1C5B7d7a5A8BAd482a767f4716",
+      "name": "Fletcher by Virtuals",
+      "symbol": "FLETCHER",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xcDd50D73B45085D71Cb05e2ca238d12C3Bd7bEBD",
+      "name": "BUTTERCOIN",
+      "symbol": "BUTTERCOIN",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xA15cD06dD305269A0f48BeBEB30aa3588Fba7b32",
+      "name": "Merrymen by Virtuals",
+      "symbol": "MERRYMEN",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x0188DA44dCc9b6C9D0d80DE904c633c5ff227777",
+      "name": "Givest",
+      "symbol": "GIVEST",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xfB4729659eeF22Bfc1c2B680F6F873f8147aaaab",
+      "name": "Robin",
+      "symbol": "ROBIN",
+      "decimals": 6
+    },
+    {
+      "chainId": 4663,
+      "address": "0xaA4b6a79Df257E50E0079cD812A92262eE3951b0",
+      "name": "Sushi Cat",
+      "symbol": "SUSHICAT",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x970078468807853bC316432E745165eB34398Ba3",
+      "name": "Urizen",
+      "symbol": "URI",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x834b31164b5e5F4a08B441D796aBB85f714bb7C1",
+      "name": "HOPPY",
+      "symbol": "HOPPY",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xE59ECcb15EA07A755eB9587EefdA7929559E1Fa6",
+      "name": "RobinFlow",
+      "symbol": "FLOW",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x47eE684E52e5d92De0B24D4E00aD45c7Af7Db9A3",
+      "name": "HoodDomains",
+      "symbol": "HD",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x84aD72f6FD6bcCab5b5aa4F3C9ab86863bD2bCDa",
+      "name": "HoodAgent",
+      "symbol": "HOODAGENT",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x0856F71C65268DA154DA4413d961cb348Dc6119d",
+      "name": "ROBIN THE HOODINI",
+      "symbol": "HOODINI",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x57a1AB439e8C24B90Ecc6534C05621d6E68ED35A",
+      "name": "Baby Cash Cat",
+      "symbol": "BABYCASHCAT",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xA3BfBccD4Aeec8ac56B17FEE3e02Dd2C60722ccc",
+      "name": "Cashcat Strategy",
+      "symbol": "CATSTR",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x46cf2cA61505902a4410B3B4242d787cD4737777",
+      "name": "Senkai",
+      "symbol": "SENKAI",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x407470F85e0b342a52AaE2F191E135cEF2947777",
+      "name": "Mizukara",
+      "symbol": "MIZUKARA",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xeaa9abB805Db03b6859662354aBfE0C2A30902ae",
+      "name": "Dog in a suit",
+      "symbol": "SUIT",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x02cf91De4E80d3dd104E5ad6FC23EB15A9B6f8e2",
+      "name": "PLEB INDEX",
+      "symbol": "PLEB",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x97e39393a9aFc4F21b1E74209eE0522E91eF028C",
+      "name": "Hoodclaw by Virtuals",
+      "symbol": "HCLAW",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xB1cB27F78B7335df8C3d8ebF0881A15BeD6BeB60",
+      "name": "Sherwood Exchange",
+      "symbol": "SWOOD",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x3AaA874b93612bF3f683b85e2739e81eaB38321e",
+      "name": "COCO",
+      "symbol": "COCO",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x0684e19528cCfD570fb00f0Ca626Dac4bdab17cf",
+      "name": "Pension",
+      "symbol": "PENSION",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x31EF2F4e678b3640A380C5882ae1A73763D138E9",
+      "name": "flowr",
+      "symbol": "FLOWR",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xe0Cc2751249B797871b694AD3779755b7D4b1111",
+      "name": "CashDog",
+      "symbol": "CASHDOG",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x5B58e24034bc052aF010d6E863ae81ACDE261b1d",
+      "name": "QuantHood",
+      "symbol": "QUANT",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x64abFc878dC340bBf33BaE4AAf39ed33Fb1828c0",
+      "name": "Yorozu",
+      "symbol": "YORO",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xDCa6da2ADcebE397C15f348F6EE38EE0eBe6b867",
+      "name": "FIDEL",
+      "symbol": "FIDEL",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xe81DC008231035C91F09633c541394B9DdF53673",
+      "name": "VORTANO",
+      "symbol": "VRTN",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xAB26d5B48bD07f1248A66FD817036f785078B51d",
+      "name": "Kansoku Labs",
+      "symbol": "KANSO",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x164D9da79722c5294369e79807980E0Bff257777",
+      "name": "utopiadet",
+      "symbol": "UTOPIA",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x8eD8Ab093d29e9ccBc26BB38Df09910Ae1d69125",
+      "name": "Nuggies",
+      "symbol": "NUG",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xFbD1Bf9d354CD8197Ab54f80778C03cc468ADAaf",
+      "name": "Vena Protocol",
+      "symbol": "VENA",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xC5aC3b7664bA1ac915145cc58F50b89eC3a2970d",
+      "name": "KAIRUNE by Virtuals",
+      "symbol": "KAIRUNE",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x1dAe71A215eE5C696cb644F030597AE4F32831C0",
+      "name": "sparkleware",
+      "symbol": "SPARKLE",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x912136B5Ce6063591e6ae47eDC76cDe98235860E",
+      "name": "GREENBOW",
+      "symbol": "GREENBOW",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x3F5e952b29bE5D70846FC2bA472BeA05761A769E",
+      "name": "foreskin",
+      "symbol": "HOOD",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x90079857237dA767c38D1d261a39848ea424319E",
+      "name": "DATA BEAR",
+      "symbol": "DATABEAR",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xF132Bd1D1770D42CF4Ec8659b9077D0d1c197CC1",
+      "name": "Ranger AI",
+      "symbol": "RANGER",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xaC9BBA3f724dFbd6EC677684783D2DE2AAE05ad3",
+      "name": "Nasdog",
+      "symbol": "NASDOG",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x9fb101579e716B2571aB069c2718cd06b69ffdD7",
+      "name": "BOW",
+      "symbol": "BOW",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x9e93EA35Be23Ab0e1E20ed6b62d3b1Cbd5234a83",
+      "name": "Cash Dog",
+      "symbol": "CASHDOG",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x0AF77e27F535256965944E617a386570f5C0432a",
+      "name": "Steel",
+      "symbol": "STEEL",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xa4874f62c8826E19cF8691BCAbd02fe1a0B7401F",
+      "name": "VladDog",
+      "symbol": "VLADDOG",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xCA70d457418b90493E5735De6eC4410C3945498E",
+      "name": "Hoodwatch",
+      "symbol": "WATCH",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x3018E275Da8D1acD16E7B803e74FcA9c251fd60f",
+      "name": "MEOWOOD",
+      "symbol": "MEOWOOD",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xa5baC17a919A10Ba0628CDA5BCf273681e1a8D4e",
+      "name": "Mystery",
+      "symbol": "MYSTERY",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xcA0Da673A451C84917d7dd0362109eFFf0f8825A",
+      "name": "eBESS",
+      "symbol": "EBESS",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x83d37C1C2c3ed4E6536A01fD92C2A75453b57cc2",
+      "name": "Prometheus",
+      "symbol": "PROMETHEUS",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x647dD517c8820fc9874E1a3f58E6e0b9A43395c0",
+      "name": "r0b",
+      "symbol": "R0B",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xbd433ecAB074AE6A740959Fb5e7bf1d02f6F57f6",
+      "name": "your hood",
+      "symbol": "UHOOD",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xec51B6E5D99487Ac5646F3311C109714b54f6ED8",
+      "name": "OUTLAW",
+      "symbol": "OUTLAW",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x5bd252b4D7AA573813D1c6A4888f778790583667",
+      "name": "STOCKCOIN",
+      "symbol": "STOCKCOIN",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x32758ae8e02B0A2CB6b802B6aAEaF74158C169F7",
+      "name": "Exterminate All Humans",
+      "symbol": "HOODBOT",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x55796b27Aa48444Fa2cAEF2BF902E12E9c280Dc9",
+      "name": "ROBIN",
+      "symbol": "ROBIN",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xa4BD8dEF4b887FD1851DEFe10AcdCf7A84437a88",
+      "name": "PepeWifHood",
+      "symbol": "PEPE",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x0aCb834130D284BFfFa1C697f02DDDaFd8F50335",
+      "name": "Hoodbird",
+      "symbol": "HOODBIRD",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xAA730F8cca8A22600f92d854322C560390FCff87",
+      "name": "Delphic Arena",
+      "symbol": "DELPHIC",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xc23d7218512c672BA6e87b7F8bccE53355f55931",
+      "name": "Bowline by Virtuals",
+      "symbol": "BOWLINE",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xd69845E0589c8D59dE25E7a885F9dCEcaEC95b69",
+      "name": "PipTrade by Virtuals",
+      "symbol": "PIP",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x94FEf3763ED87051267dCd7FfC5DF416B6C03a7E",
+      "name": "Robinhood Payments Protocol",
+      "symbol": "RPP402",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xC0b57404486baE3deCd0f47c49406214A303daC8",
+      "name": "catwifcap",
+      "symbol": "CAP",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x79D2234Ed4Ee24880835F261DF9A98FcEfC7600e",
+      "name": "The Hood",
+      "symbol": "HOOD",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x8fDE2C15D44eB7Cc1A889bc74633e226F91d3295",
+      "name": "ROBINHOODIES",
+      "symbol": "ROBINHOODIES",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xf55F03Ea76c4e21F263631b1860b55E255ACb339",
+      "name": "MOG CAT",
+      "symbol": "MOG",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x364D9F23ede3aDA0F5e3f41DF10f0a0D01C57777",
+      "name": "Quiver Money",
+      "symbol": "QUIVER",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xa9038D2c4E798d10dD46c2FDB1f72c9B397bbDAD",
+      "name": "vladdy",
+      "symbol": "VLAD",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x281079a7832B15238Ed9C6eC1e787f3Ed9DB6AD1",
+      "name": "The Hoodies",
+      "symbol": "HOODIES",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xACe3C5Adc456dE444501D91C12B0b03f902EB250",
+      "name": "Nerve",
+      "symbol": "NRV",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x15e8b90d9444d1A5E9b39f5C9547A104ae69bA11",
+      "name": "buy and retire",
+      "symbol": "530A",
+      "decimals": 9
+    },
+    {
+      "chainId": 4663,
+      "address": "0xaAb3d2E25869DD9661e7A886B9A51c02Ee6c7777",
+      "name": "StockPackz",
+      "symbol": "PACKZ",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x6A4BaA1927F37256017342DBD8FEc0c12831B8e3",
+      "name": "Pulse Pastures by Virtuals",
+      "symbol": "PP",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x729BCB002e38f415502596617Cd52321aCb4e681",
+      "name": "Stocktopia",
+      "symbol": "STOCK",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xE555853720737512E3f8Ccf64159A087B4Da51db",
+      "name": "Bull in Hood",
+      "symbol": "BIH",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x516c0878acca15E7eB2f6a401b5B6cd2a0f9f455",
+      "name": "Run Your Money",
+      "symbol": "RYM",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xe013e34F03F42d49E836d59CF6353B897c337777",
+      "name": "RAMENCOIN",
+      "symbol": "RAMEN",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x5d6Fa71583E40d6a40AB09Cd071F24F6603b0970",
+      "name": "Yarrow",
+      "symbol": "YARROW",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xA56605E4c65e702F72830bf6880E821588BAb836",
+      "name": "Finance Bro",
+      "symbol": "FINANCEBRO",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xDb0c60375Be0031B2817fd0c9D178bA3a85b6666",
+      "name": "HOOD OF MEME",
+      "symbol": "HOME",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x218EEc7d0C6A26bA119063B3228B8D04085545D3",
+      "name": "LMEOW",
+      "symbol": "LMEOW",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x3D0a2e4763EeE58a7c631ACF7fF13Ad6398A5141",
+      "name": "ArcherAutomates",
+      "symbol": "ARCHER",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xBD8e0244791B67547b4aE8cFc9463AB19f6e9c08",
+      "name": "Boe",
+      "symbol": "BOE",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x7f3d6B93809Fd4534Bf3C5B25dEEAeC0aab5a1D8",
+      "name": "RANDY",
+      "symbol": "RANDY",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xa79e6Db2549c541b6CAe25e99021728425b9d0E9",
+      "name": "frog cat",
+      "symbol": "FROGCAT",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x745C1C97551204F10cd5Eb51c1B6902FeCe13b0E",
+      "name": "unknown0",
+      "symbol": "UNK0",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x636358c682843ca3976b32cb4dd5FB13fB407777",
+      "name": "Escape The Fed",
+      "symbol": "ETF",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x343a9C531AcF28c4d9f4cd8Ef2d6413CEBa3c2df",
+      "name": "Mr. Goxx",
+      "symbol": "GOXX",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x25824447ED0E26B0741858b67065bB6BD0017B15",
+      "name": "HOOD6900",
+      "symbol": "HOOD",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x8baDa99332848483995ef9c61F4bfFcED1baFEED",
+      "name": "CatCoin",
+      "symbol": "CATCOIN",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xCA9c78Dd337A67F6e0077F65F5E9218719d30eDf",
+      "name": "NetNet",
+      "symbol": "NET",
+      "decimals": 9
+    },
+    {
+      "chainId": 4663,
+      "address": "0x8b7dAF8ca650Ab30dF4c686e1E3689E9248732C6",
+      "name": "Boardwalk",
+      "symbol": "BWLK",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xA80Ba06F0a0327E68dA6BedE67eB35ac023D6e62",
+      "name": "The Floor",
+      "symbol": "FLOOR",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xb1d46EfF0e3D1a4169A4D4159B46c5783b4F7a05",
+      "name": "Lemon Protocol",
+      "symbol": "LEMON",
+      "decimals": 9
+    },
+    {
+      "chainId": 4663,
+      "address": "0x7331991062f3B1E4eb0FD0506bF1ff0779e08b91",
+      "name": "Dopehood",
+      "symbol": "DOHO",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xD1D4BBE54fDEafC83693420c5ADe4A2aBE6A90Da",
+      "name": "Dark Arena",
+      "symbol": "DARK",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x7e86381A763F0Ecca2bDF27C54eAC403ddD48123",
+      "name": "GameStop",
+      "symbol": "GME",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x9108f41aE052CA5A096405cf05097bF4f46B738f",
+      "name": "Wink Cat",
+      "symbol": "WINKCAT",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x10dc3d3719b507e6bF3fC90c3D327d8590827777",
+      "name": "MEMESTOCK",
+      "symbol": "MEMESTOCK",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xa784B82c39C482d3Fbd6cDD93Ccf9a230b09Dfe7",
+      "name": "Nibor",
+      "symbol": "NIBOR",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x86a24426D1FC5dfDEe454120af3ECc3Cc552789b",
+      "name": "pow",
+      "symbol": "POW",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x692dCCa648e2E26baAf9Da4aebF7cDd5Ac2171D5",
+      "name": "robn",
+      "symbol": "ROBN",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xDa2a4b23459e9ca88183e990802be644AcA7C4B0",
+      "name": "Scry Agent Ward",
+      "symbol": "SCRY",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x20Aa6E63076EE856F46bb31f7D30E60B335B11E9",
+      "name": "Dog on Wire",
+      "symbol": "DOW",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x839b8bd8ED3d2F1be5a709CE99144337296681c7",
+      "name": "booh",
+      "symbol": "BOOH",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x2b10D89bA75cfE18f2678a66e4c18c1005b03AFA",
+      "name": "HoodPerp",
+      "symbol": "HPERP",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x53d2e1225AaCe4551194eCBB6bbE5c44d94AA5fa",
+      "name": "Robinhood",
+      "symbol": "ROBINHOOD",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x0c1eD62D7811e5b437e537Ac9d0592469C119C74",
+      "name": "Dih",
+      "symbol": "DIH",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xdAE109b18129751A4283e5a72E183ABfC728C024",
+      "name": "Ribbit Capital",
+      "symbol": "RIBBIT",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x7B549124b6D04b60E4E971d2825d0955f1FCcFB2",
+      "name": "RobinWood",
+      "symbol": "ROBINWOOD",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xC8910b25322858E1E15E8D25CEbefca75DCc9F2A",
+      "name": "Bycocket",
+      "symbol": "BYCOCKET",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xe3a7d490324B8a3Da0F71a63BFA08Ae9E57B1CD9",
+      "name": "Wagmi",
+      "symbol": "WAGMI",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xB0E280C6f79BAb2eC58C7D9f2Ee2A14D764751B4",
+      "name": "HOODIE",
+      "symbol": "HOODIE",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x02B88915670F7e0a8E4C5EA6B8Eb4A0901295B5B",
+      "name": "United States Energy Reserve",
+      "symbol": "USER",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x1383b43AeD527485F191b60060f5b5471F71B1ca",
+      "name": "Global Dollar",
+      "symbol": "USDG",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xfD584f7397Ed0F42266bCa2f8e3fc264aa12d409",
+      "name": "The Robinhood",
+      "symbol": "VLAD",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xc8b17236c5b7303253946f40f56fa92128029f0D",
+      "name": "Catch A Token",
+      "symbol": "CAT",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x2CE3E396E069Ac9FA62046F423267072E06E77af",
+      "name": "Global Dollar",
+      "symbol": "USDG",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x6b3A8A50F2B7717ba7d0DB5298124e16151A9A17",
+      "name": "The Juggernauts",
+      "symbol": "JUGGERNAUT",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x1E9e4dD08C116DF16DF478f82c6a3823B78F0eea",
+      "name": "Dog in Hood",
+      "symbol": "DIH",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xfc0ddA7dF2d57321dB308bA7C751e9606d4FC71C",
+      "name": "Pickle",
+      "symbol": "PICKLE",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xf609CbA3C55Ccbc639d60e0e20d28461cb6D10BF",
+      "name": "AMERIICA 250",
+      "symbol": "USA250",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xc44616F8c395760fB6C38710130Ccbbe8dA71Af4",
+      "name": "Cash Dog",
+      "symbol": "CASHDOG",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x27308faE56b94559B528A586A8E7B38C4ed632C8",
+      "name": "Cash Doge",
+      "symbol": "CASHDOGE",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xF21cE8242a3b22cA620525Fa1B6a208591E626e7",
+      "name": "AMERICA 250",
+      "symbol": "AMERICA250",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x411677FFd1291e02EDcd39eAbb4B43FF01e7Cc68",
+      "name": "Bycockets",
+      "symbol": "BYCOCKET",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xF9f9dDd944B96210bd80e5F64Df7D6B20e806E80",
+      "name": "Scale",
+      "symbol": "SCALE",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x6cA55A9668D6737488381146b3a0ED99c6c03326",
+      "name": "dogedoge",
+      "symbol": "dogedoge",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x603785AC450451705E856B80147ae8D706e14c19",
+      "name": "American Hoodie",
+      "symbol": "USHOODIE",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x2474c7ba6bfBE9f5A81d0c0696E43Bb5F93c0059",
+      "name": "banana cat",
+      "symbol": "bcat",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xBeEff033F34C046626B8D0A041844C5d1A5409dd",
+      "name": "Steakhouse USDG",
+      "symbol": "steakUSDG",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x2e21A3f3b0805e687558546cb1A3517FeF3a011a",
+      "name": "United States Water Reserve",
+      "symbol": "USWR",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x68BF7b08641980Fb54fF17aFAA09250EEe55997b",
+      "name": "RobinWifHat",
+      "symbol": "RWIF",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x1273eAB5fE529717a1324AFf541A0581DA7cD8E9",
+      "name": "BONK HOOD",
+      "symbol": "BONKHOOD",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x848d6d9D12335aEee26B30d8a59be7efEFBe5ca0",
+      "name": "THE JUGGERNAUT",
+      "symbol": "JUGGERNAUT",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xa91b01fb938e91958Dd39E74F82c3bcF376E9A0b",
+      "name": "Vault",
+      "symbol": "VAULT",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x44318785554bf11FfD164A6F98d9A453E2Fa74af",
+      "name": "United States Global Dollars",
+      "symbol": "USDG",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xaE034AD76a5fb4EF7c7A052Bb16E3EFc97b7429B",
+      "name": "The Pon Dog",
+      "symbol": "OZZY",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x6Ae0bD295251186c1429a07c2e989B484a715a0C",
+      "name": "DOG WIF",
+      "symbol": "$DOGWIF",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xc0AF125fe71ab00F96Ea57E8a958bbAbaA5bDDCA",
+      "name": "Strategic American Oil Supply",
+      "symbol": "SAOS",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x3267184aB2EF6d8E57B0EDb0DD6A97E4b28128C1",
+      "name": "RobinHood Bounty",
+      "symbol": "RHB",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x6026e724D4150E9B534A41349E4317DE4b33EB4e",
+      "name": "DIVIDENDS",
+      "symbol": "DRIP",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xe113b41EA002D61a3EAaaf498718750e13B4B2B4",
+      "name": "The Little Guy",
+      "symbol": "JAGGERNAUT",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x98ba3451a8580d6Aa3CE9DDeF9c7816ae8DAFCca",
+      "name": "ROBBIN HOOD BABIES",
+      "symbol": "HOODIO",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x97A0E15D40a879C2b463Efee52f6243779329f7b",
+      "name": "HOOD99",
+      "symbol": "HOOD",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xaD0f8A68702a2CAA7B48A5Da0e3E068FB026a821",
+      "name": "CookerHood",
+      "symbol": "COOKERHOOD",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x48025D90Af58c01e9Ad15b90D1D0de68B0028904",
+      "name": "The Robin Bull",
+      "symbol": "ROSEM",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x7B383b61f7F388252ded2509BDa48C704B7E7310",
+      "name": "The Juggernauts",
+      "symbol": "JUGGERNAUTS",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xAc13348444e9FC0584eaCE3831970af2011951b1",
+      "name": "Global Dollar",
+      "symbol": "USDG",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x3eE1Dfe5b522bC3D8dc8F72449339814B76f3f3c",
+      "name": "Stellar",
+      "symbol": "Stellar",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x1ED6808f46a7D136B8Eec104cc67bD3Ce6D4354e",
+      "name": "Robinhood Meme",
+      "symbol": "STONKS",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x19B6bE6597FCB2E52a3D0e608D8a09DCEDE5595b",
+      "name": "BOW",
+      "symbol": "BOW",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x0dc083838Bc223B450Dd1077F2e2b2FB6636219C",
+      "name": "DOG WIF HOOD",
+      "symbol": "DOGWIF",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xFf0cD8E3920e6F01a8672C3672A60a4f8a0B73fB",
+      "name": "SHILLING",
+      "symbol": "SHILLING",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x6CFfC19F12fdB33c5c737A43f09F4550204c47dA",
+      "name": "WallStreetBets",
+      "symbol": "WSB",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x2E911d81874c52a4e2fbcfF38661cFE0185457BE",
+      "name": "SPCX690",
+      "symbol": "SPCX690",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xA9b2c80BbF476eA3dE394a96d552b4d1ba38CA8d",
+      "name": "Mog Dog",
+      "symbol": "MOG",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x23bE57302B9686c4F7421B597458132B761c4B4b",
+      "name": "The Odyssey",
+      "symbol": "ODYSSEY",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xE2cbAebc27012b4707Adf5Ad4BD249bA6D4e8bB8",
+      "name": "Hoodie Cat",
+      "symbol": "HOODIECAT",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x3C64Bb845Bd26F75F66A806b52211Ef8F8204857",
+      "name": "Messi",
+      "symbol": "Messi",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x48FE62970E2b3962eD9c59f0Fce7e5a43b63eA5B",
+      "name": "PrizeFight by Virtuals",
+      "symbol": "PRIZE",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x2E575F1C3A116AaB680EEC38B88b94eE6363E968",
+      "name": "HOPPY",
+      "symbol": "HOPPY",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x1e92bE2F2a40A8FDd387e250d7dF397c738F11d4",
+      "name": "MEOW",
+      "symbol": "MEOW",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x3347007224e8B91d945D0c6d903A2EE37d99C533",
+      "name": "ROBLOX HOOD",
+      "symbol": "ROBLOX",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x4Db714E85640395C2D1B921ad5784529d6d4cC13",
+      "name": "United States Robinhood Reserve",
+      "symbol": "USRR",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xdb81A12De6C0AebeDDf2D85d531DD50cac7366eF",
+      "name": "Globals Dollars",
+      "symbol": "USDG",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x559fa39ED96774ad971d3c9B1adB9BC44D22467F",
+      "name": "Robinvista",
+      "symbol": "VISTA",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x56f6E4A3AF7923671055E6841570419e8A5171cA",
+      "name": "Vaults",
+      "symbol": "VAULTS",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xEE25e349aADD09Dd431111D3177172eb6C782d20",
+      "name": "Strategic American Oil Reserves",
+      "symbol": "SAOR",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x19c66aACA695Fb0D996263e717F19EFAB7F3ddD4",
+      "name": "Open AI",
+      "symbol": "AI",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xA722b48660520b9BeE0f8680cdA79e6631C18a75",
+      "name": "Cat in Hoodies",
+      "symbol": "HOODCAT",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x234BEa78f235BF17F32F456dA246eb8E93967b8A",
+      "name": "Robinhood Summer",
+      "symbol": "SUMMER",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xfE1fB33CA2EC975Bb21b239a0A126B1671974522",
+      "name": "MR.HOOD",
+      "symbol": "H-O-O-D",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x3ad5Be9931AA71A5906E44BdBd9a1961aA8c62ed",
+      "name": "THE HOODIES",
+      "symbol": "HOODIES",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xaA382b6b067C8a555b23EB2CDc73AcD9674F18AF",
+      "name": "Pons",
+      "symbol": "PONS",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x42B4FA90438eCB1A0C2676ff25A9F27355DD53c2",
+      "name": "global dollar",
+      "symbol": "USDG",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x1C35DA30A4563dD96E973274c598cc3adb21a78b",
+      "name": "Chas Bank",
+      "symbol": "CHASBANK",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x071B5078823F2Ca5e6F7238a1Ddb2054667B8Cb4",
+      "name": "Robin Brother Hood",
+      "symbol": "HOOD",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x8DA63fA55a11cf9FbAc3c050D01aaaB3a8Cc6154",
+      "name": "CASH CAT",
+      "symbol": "CASHCAT",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x1197D6F948b6C4BE5b76087F3C2564AD705Cb42A",
+      "name": "Black Cat",
+      "symbol": "CAT",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x6c4ceA38e736Fc675225e47747bF7E2aF1Cb15e0",
+      "name": "Pons",
+      "symbol": "PONS",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x45b0728A0AB894971Bdab0D5972C01927590da4C",
+      "name": "buy and retire",
+      "symbol": "530A",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xB9031Ddc4862Df3048dc2A06e230dc1c984d9421",
+      "name": "HOODMAXXING",
+      "symbol": "HOODMAXXING",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x89ee83f33De2699753E8DbF62abe55E72db54F5A",
+      "name": "Business Cat",
+      "symbol": "Emilio",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x26e5FC88a5e34E857bCF7d34Ac74c8F569F09fAE",
+      "name": "UNICORN",
+      "symbol": "UNICORN",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x73ACFC8352B6A9F0BaAcd02a266E58fDE4b1C183",
+      "name": "Global Dollar",
+      "symbol": "USDG",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x087904A917A8acfb70E0f06E20A9582cCFb8FEb7",
+      "name": "MONSIEUR",
+      "symbol": "MONSIEUR",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x903126BAA831043f706999DCCB6D08dF971e9888",
+      "name": "HOODL",
+      "symbol": "HOODL",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x698EFecA2A237A5d70A291306436E875C24c74ac",
+      "name": "Real World Asses",
+      "symbol": "RWA",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x4BBf17450f24F3246c43Cd3C26cAd874e5F91863",
+      "name": "BOW",
+      "symbol": "BOWLANG",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x9b3ee27Fb019564B672170Dd96Be489365c0FFD7",
+      "name": "robinscan",
+      "symbol": "ROBINSCAN",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x9D144D6e9997CF7E79A89Ddf349cca1eec5929E8",
+      "name": "Steak House USDG Vault-CASHCAT",
+      "symbol": "Steak",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x36f4d7f0Fa5c7348416282e04380dDfF30ca4be2",
+      "name": "Global Dollar",
+      "symbol": "USDG",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xE12925A458ABA5611D4E95A2F164bB4ea6A53688",
+      "name": "SKI MASK HOOD",
+      "symbol": "SKIHOOD",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x46Ad021918B871804ABF7D1Cf3cD94D792b80A4b",
+      "name": "Reverse Robin Hood",
+      "symbol": "SHERIFF",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xEA85D1959ae19bEEf8df6dB0057dc1f1892c99f9",
+      "name": "Robin Chain",
+      "symbol": "ROBIN",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xc2362AfF2A2a4CC1f48cF3Dab2C4e2605eb94BA3",
+      "name": "GameStop",
+      "symbol": "GME",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x7f997D0D842748A3187Ce6BC770097829735b5F0",
+      "name": "What If",
+      "symbol": "IF",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x2E2cC90d2a299d19eF00dB83F38686d3398bf238",
+      "name": "STRATEGIC WORLD OIL SUPPLY",
+      "symbol": "SWOS",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xBDBCC8d3C8B08B4b20eDCBB41Ada12BB8aB81382",
+      "name": "ArcherAutomates",
+      "symbol": "ARCHER",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x535a1e71e12d879078FC7Ae17C0371765D4BEd05",
+      "name": "POW",
+      "symbol": "POW",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xa660c6Be80Ecc5A2D01Dc12D728baE044268443a",
+      "name": "The Bull Cat",
+      "symbol": "BULLCAT",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x565EF086eFBe670eB0a57407f6A27ba2628186F5",
+      "name": "Gold Dog",
+      "symbol": "GOLDDOG",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xad491Aae94e11A81589908a8d65C24fe84Af46d5",
+      "name": "ROBINSCAN",
+      "symbol": "ROBINSCAN",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x619189a00011515D8345569dB3A43f3098d2fE5F",
+      "name": "Grok RobinHood",
+      "symbol": "GROKHOOD",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xD2F7D3FD5188EC32f6f9f10F173FCEbdB00ee9f3",
+      "name": "Memestock",
+      "symbol": "MEMESTOCK",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xa22833f7d28101949E9Cc2fF96CbaC9f4e144f98",
+      "name": "Profity",
+      "symbol": "Profity",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x6377Fa658e117285BbDE0e15b81064A597c4a3d5",
+      "name": "HOODPEPE",
+      "symbol": "$HPEPE",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x2F53604fc3A6EE9C479370561b50c2c90aa6C25a",
+      "name": "WISHBONE",
+      "symbol": "WISHBONE",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x44a21c838Ea3e5b3615f90536575bBC021a9Ca34",
+      "name": "one KLIK can change your life",
+      "symbol": "KLIK",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x990a490015177BA0FdeE098059C6d727Dfd210Ab",
+      "name": "Pons Dog",
+      "symbol": "PONS",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x4D8d7bd8897711654642307C268CEd5d74fAbcDf",
+      "name": "Benji",
+      "symbol": "BENJI",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xF877C9717C913fDeC1bD2989a026bc5189dfb010",
+      "name": "U.S Oil Reserve",
+      "symbol": "USOR",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xD5B821f7915b170194fcF482dF2995aeADe55e0E",
+      "name": "Minecraft Robinhood Edition",
+      "symbol": "HOODCRAFT",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x74c5da7be03A9d3f52861Dc099D4eF283796085A",
+      "name": "Grokius Maximus",
+      "symbol": "GROKIUS",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x160F8c1a3F47426E5c9f74E908339F8AF2eEA724",
+      "name": "Robinhood Inu",
+      "symbol": "RINU",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x85de7A1C858426cbeF1F005267d8ef4a0534f556",
+      "name": "Robinhood Cash Cat",
+      "symbol": "MYSTERY",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xC98c0FA1DE1757D8b81Ceb8b5Bd351Ee39b9F345",
+      "name": "Robinhood and Andy",
+      "symbol": "ANDY",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x673Dd54b64bDcc19B5B237f5c785535177E59Ac2",
+      "name": "Batman And Robin",
+      "symbol": "BATROB",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xe9C494E2D44490A72aac2e33AaE24CEe4f49Ac81",
+      "name": "Pointlesss Coin",
+      "symbol": "Pointless",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xe6a1003fc5eEB49129496556865DA14b38De15EF",
+      "name": "Archer Robin Wif",
+      "symbol": "ARROW",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x577e4109E2a5A166d5f1a2395e93cF9B6Cb44243",
+      "name": "Minecraft on Robinhood",
+      "symbol": "ROBINCRAFT",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x350d6414DeC108fD70fdeA59Ca2C4aF27afD3BA8",
+      "name": "magic internet hood",
+      "symbol": "mih",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x7Bd5288eEF0a561e6E53543cdD1b87c105D6692f",
+      "name": "padrush.fun",
+      "symbol": "PADRUSH",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x714126250B6793ecb13711FDC1D6D987987E4368",
+      "name": "Cash Dog",
+      "symbol": "CASHDOG",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x1eB0F98f007220bdd3eb3437e3fF461ab635DB29",
+      "name": "Dog In Hood",
+      "symbol": "DIH",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x604769aE682228e2c5BD940c405b3a3C4562711e",
+      "name": "In-N-Out Borgir",
+      "symbol": "BORGIR",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x84373b4c98071C360FC10A5Ad585942e34f6E683",
+      "name": "Minecraft on Robinhood",
+      "symbol": "ROBINCRAFT",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xa23D52b30c2985A838284453d0f8609583789bab",
+      "name": "ARROWCAT",
+      "symbol": "ARROWCAT",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xB3c492E7961abFEf34dB2da013c1b2551185155D",
+      "name": "MEME MAN",
+      "symbol": "MEMEMAN",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x2875b1b7f33b4b33dFB2534055b9c21fEEbbB82E",
+      "name": "BOW",
+      "symbol": "BOWCIL",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xF89cD9A896a5Cb9d5225A400bd1Cf46ADCD0f325",
+      "name": "SLIPPY",
+      "symbol": "SLIPPY",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x3d14a08285cE721d5aDAF9cA62A161b59840Ab2d",
+      "name": "Imagine",
+      "symbol": "IMAGINE",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x82e2B0A4c8c8D388cA53Ce7517394D139B94F79F",
+      "name": "The Robinhood Guy",
+      "symbol": "VLAD",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xf16a1a03e81F4D3E58D895ee18EC41e6b319f9dF",
+      "name": "Throbbin Hood",
+      "symbol": "TH",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x4678F597eBa8d8F3dFEb67bA01fB1A99d0FB5302",
+      "name": "meow in hood",
+      "symbol": "meow",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x4aE94fC69DBdB3120543243e75C6401DDB9f6B99",
+      "name": "pons Hood",
+      "symbol": "PONS",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x46140F4659ABd8a0F3E667FC072bbAb68e789D00",
+      "name": "Nerve",
+      "symbol": "NRV",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x36eEB688e2EdD9Fa44D96D6dF421a796F3619Bdc",
+      "name": "Wen Lambo",
+      "symbol": "WEN",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x2290fb0bBf335Ac54960BcF6EB32bA69517073B9",
+      "name": "Global Dollar",
+      "symbol": "USDG",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x1e16b72fF8dfEDd55C5325c92A26733e9B0b5dE5",
+      "name": "Digital Oil Chain Technology",
+      "symbol": "DOCT",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x40E4d3AA33EC4251235DA1c1A0915cbb800e486A",
+      "name": "HoodRoar",
+      "symbol": "HoodRoar",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x7D17925Ec264741Bf792da60F9E61Bab9BaE069a",
+      "name": "Vaults",
+      "symbol": "VAULTS",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xc1dEBF31Cb7298435078903421D48e71D6B43264",
+      "name": "HOOD CLAW",
+      "symbol": "HOODCLAW",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xCB5cdc5A5BDF70EcA3B35Ab8350eC3F5363B0c45",
+      "name": "ROBINHOOD PEPE",
+      "symbol": "REPE",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xB4811de0C6A93c071AF8cf6Fd775B9b78da1522d",
+      "name": "Agent RH",
+      "symbol": "RH",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xc16008359B134ECfE05c7316990111cE53897C40",
+      "name": "banana cat",
+      "symbol": "bcat",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xF61E8F09f8D1B0ED560579eEAd299F71b2A8deC8",
+      "name": "CashBon",
+      "symbol": "CASHBON",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x4dcCc2C9da8af5e8D49347Cf8fF1E03B7A65dc58",
+      "name": "Ansem",
+      "symbol": "ANSEM",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xC928c8a26D51141439A418E061C8F8d67638e257",
+      "name": "World Collective Oil Reserve",
+      "symbol": "WCOR",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x10E0ecF20D7ae32184011458f2B91CEea3BDD4E4",
+      "name": "Kisonli Hood",
+      "symbol": "KISONHOOD",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x6aC9514620373844819C6fDd204Eb1042Db08158",
+      "name": "Friar Tuck",
+      "symbol": "TUCK",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x26BA19C97f1e0eC932BD111C6C08d15451E0E40D",
+      "name": "RobinCat",
+      "symbol": "RobinCat",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xA07a181570a59d00fc5923552b04e5467DC87250",
+      "name": "RUGDROME",
+      "symbol": "RUGD",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xf8383496254db6b3670Be82B3E6e85e90148852c",
+      "name": "Penguin Hood Coin",
+      "symbol": "HPENG",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xE355e4F1Bf56D4957439bBb3396bC122D99b7837",
+      "name": "American Relief Oil Program",
+      "symbol": "AORP",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xCB7eD3aF543d9e78F9759AD71FE1c8e02A794Ad0",
+      "name": "Lady Marian",
+      "symbol": "MARIAN",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x103B4AF0c522236707D404092551ce7c0B242ac4",
+      "name": "Startegy Global Oil Reserve",
+      "symbol": "SGOR",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x31BE73a1050FEbf3B6f0e0EA09f81FE9855BA760",
+      "name": "American 250",
+      "symbol": "American250",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x49f6A3E12a9366B0fDbaf632781317115FA699bd",
+      "name": "Chillhood",
+      "symbol": "CHILLHOOD",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x15CBBB52722055cee056C52b2A1Fe1dB7FF485c6",
+      "name": "Robinhood Scam",
+      "symbol": "HOODLER",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xE4a0Ad0014aF2c3FaCeF9657E2EF9BA18809b700",
+      "name": "HoodScan",
+      "symbol": "HOODSCAN",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x5D7335aD46585fe87946040F024019dEb5F2B6d7",
+      "name": "Stox",
+      "symbol": "STOX",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xEeDbf1cb70d71A0C6d471a63C766B3e760e1Dc15",
+      "name": "ARROW Coin",
+      "symbol": "$ARROW",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xBFD0461a7db5462306BbCA78bf4665dF280e2632",
+      "name": "Karma by Virtuals",
+      "symbol": "KARMA",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xff3a8aAdd2C6bDB380b2c2e752DAf445e2151b09",
+      "name": "CashCow",
+      "symbol": "CASHCOW",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x82C45aFF34599Dab9f70AF0CC6c7baF91016401C",
+      "name": "Robinhood the Dog",
+      "symbol": "ROBINHOOD",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xD6b224Dc0f0c7f8430f6aD01E25Df63d2499d83B",
+      "name": "Real World Asses",
+      "symbol": "RWA",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xD0853B30738712634F78692466190a4A49f685C3",
+      "name": "Beast Financial Services",
+      "symbol": "MRBEAST",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xfC519E81Dbf8645112b68171e3e06AC3fd0c8675",
+      "name": "Memes By Virtual",
+      "symbol": "MEMES",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x2A1706ad3A149262FAf19c22830071F465747487",
+      "name": "Hoodbird",
+      "symbol": "HOODBIRD",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x5EADCaa49e6cc1B7157d9983e62f5CcEE0de89d6",
+      "name": "Global Dollar",
+      "symbol": "USDG",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x284028E2B72812c8503227B3e47b84aBbA5BC9B7",
+      "name": "HOODIEZ CORN",
+      "symbol": "HODIEZ",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x6678C1EEDD02ACAE71B2fB6AEDE60EF80f96B4A2",
+      "name": "CASHCAT404",
+      "symbol": "CASHCAT404",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x01d5bb457216E047eb6557B27d98aFfccF13Fb9F",
+      "name": "Sherwood Protocol",
+      "symbol": "WOOD",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x167Dadf3a3665953c2de2fab0E69d27Af8064663",
+      "name": "Robinhood Bird",
+      "symbol": "BIRD",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x32bd92Da4EeF4255B9BA2BB9F17E26d5D5A2a1f9",
+      "name": "Karma by Virtuals",
+      "symbol": "KARMA",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xA7d6bC05Dea716D468990DDb307147c3CBcE2b68",
+      "name": "Jimothy The Raccoon-PumpHood",
+      "symbol": "Jimothy",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x022c88CdA40224a79679709829ba1Fb6B1A1E4Cc",
+      "name": "Apple Cat",
+      "symbol": "APPLCAT",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x9F77E0480b1838Adb2D199D7fe68EAf75933D91e",
+      "name": "Bottle of liquid",
+      "symbol": "BOTTLE",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x2335F11d2190366Fa6303f135c77ca8396591801",
+      "name": "Shiba Inu Hood",
+      "symbol": "SIB",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x70c4b275C6ef812565Cd8BB5ae90Bf685Ee0661C",
+      "name": "BOW",
+      "symbol": "BOW",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xaD2dC3e1a741CfCEb6e3a8D8a9b982DF7C81A7FE",
+      "name": "Sazare",
+      "symbol": "SZR",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x01365941A20F5D52C9b4e5E1e305C9768f884410",
+      "name": "r0b",
+      "symbol": "r0b",
+      "decimals": 9
+    },
+    {
+      "chainId": 4663,
+      "address": "0xC9B23D0C9A92dD12a4c502F1FC059a41cc0348b8",
+      "name": "Steakhouse USDG",
+      "symbol": "steakUSDG",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xC60566c30d93EC373A5C3924ED701DD99F7143eb",
+      "name": "HOODers",
+      "symbol": "HOODers",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x1d717270A1Cfb84f2CAD457196b72a5Bd481EB9E",
+      "name": "robinlaunch.fun",
+      "symbol": "RL.FUN",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x4208FBD171f768DD3326BCfA6E6DFa30CC2E2d30",
+      "name": "WISHBONE",
+      "symbol": "WISHBONE",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x15885F4176D272304323b37545dBdcDd1a6CE67C",
+      "name": "Rocket",
+      "symbol": "Rocket",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0x0EDdB10a70D63592cf5A2E727B3Dd6bdbD99F06D",
+      "name": "Cash Cows",
+      "symbol": "CASHCOWS",
+      "decimals": 18
+    },
+    {
+      "chainId": 4663,
+      "address": "0xDF654f7e17b5fc5C93b1DfB12d5B0167aBEFF297",
+      "name": "PEPE HOOD",
+      "symbol": "PEPEHOOD",
+      "decimals": 18
+    }
+  ]
+}

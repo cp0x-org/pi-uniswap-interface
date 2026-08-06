@@ -1,6 +1,6 @@
 services:
   pi-uniswap:
-    image: cp0x/pi-uniswap-interface:0.1.889
+    image: cp0x/pi-uniswap-interface:4.101.7
     container_name: pi-uniswap-interface
     restart: always
     ports:

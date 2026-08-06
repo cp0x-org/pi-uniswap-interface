@@ -54,6 +54,12 @@ function getTokenLogoURI(address: string, chainId: SupportedChainId = SupportedC
     return `https://raw.githubusercontent.com/Uniswap/assets/master/blockchains/${networkName}/assets/${address}/logo.png`
   }
 
+  // Robinhood chain has no upstream logo host, so icons are bundled locally under public/images/robinhood
+  // (see scripts/generate-robinhood-tokens.js). Missing icons 404 and fall back to the generic Logo placeholder.
+  if (chainId === SupportedChainId.ROBINHOOD) {
+    return `${process.env.PUBLIC_URL}/images/robinhood/${address.toLowerCase()}.png`
+  }
+
   // Celo logo logo is hosted elsewhere.
   if (isCelo(chainId)) {
     if (address === nativeOnChain(chainId).wrapped.address) {

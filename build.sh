@@ -34,6 +34,7 @@ docker buildx build \
   --platform "$PLATFORM" \
   --build-arg VITE_APP_BASE_NAME=/ \
   -t "$IMAGE:$VERSION" \
+  --push \
   .
 
 if [ "${PUSH:-0}" = "1" ]; then

@@ -7,6 +7,7 @@ import arbitrumCircleLogoUrl from 'assets/svg/arbitrum_logo.svg'
 import celoLogo from 'assets/svg/celo_logo.svg'
 import optimismLogoUrl from 'assets/svg/optimistic_ethereum.svg'
 import polygonMaticLogo from 'assets/svg/polygon-matic-logo.svg'
+import robinhoodLogoUrl from 'assets/svg/robinhood_logo.svg'
 import ms from 'ms.macro'
 import { colorsDark } from 'theme/colors'
 
@@ -18,7 +19,7 @@ import {
   BNB_LIST,
   CELO_LIST,
   OPTIMISM_LIST,
-  UNI_LIST,
+  ROBINHOOD_LIST,
   ZKSYNC_LIST,
 } from './lists'
 
@@ -300,9 +301,10 @@ const CHAIN_INFO: ChainInfoMap = {
     explorer: 'https://robinhoodchain.blockscout.com/',
     infoLink: 'https://info.uniswap.org/#/',
     label: 'Robinhood',
-    logoUrl: ethereumLogoUrl,
+    logoUrl: robinhoodLogoUrl,
+    circleLogoUrl: robinhoodLogoUrl,
     nativeCurrency: { name: 'Ether', symbol: 'ETH', decimals: 18 },
-    defaultListUrl: UNI_LIST,
+    defaultListUrl: ROBINHOOD_LIST,
     color: '#00C805',
   },
 }

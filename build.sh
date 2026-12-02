@@ -1,44 +1,68 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+# Builds a multi-arch image from ./Dockerfile and pushes it to a registry.
+#
+# This file is the same in every cp0x interface repository: copy it as is,
+# together with .github/workflows/docker-image.yml and .github/CODEOWNERS.
+#
+#   ./build.sh <version>
+#
+# Environment overrides (all optional):
+#   IMAGE             image name without tag   (default: the repository's Docker Hub image, see below)
+#   EXTRA_TAGS        extra tags, space-separated, e.g. "latest main"
+#   PLATFORMS         target platforms         (default: linux/amd64,linux/arm64)
+#   EXTRA_BUILD_ARGS  anything else to pass to `docker buildx build` (e.g. cache flags in CI)
+#
+# Examples:
+#   ./build.sh 0.1.3
+#   PLATFORMS=linux/amd64 ./build.sh 0.1.3
+#   IMAGE=ghcr.io/cp0x-org/pi-sky-interface EXTRA_TAGS=latest ./build.sh 0.1.3
+
 if [ $# -ne 1 ]; then
     echo "Usage: $0 <version>"
     echo "Example: $0 0.1.3"
-    echo ""
-    echo "Env vars:"
-    echo "  PLATFORM=linux/amd64   целевая платформа (по умолчанию linux/amd64 — под сервер)"
-    echo "  PUSH=1                 пушить в registry вместо загрузки в локальный docker"
     exit 1
 fi
 
 VERSION="$1"
-PLATFORM="${PLATFORM:-linux/amd64}"
-IMAGE="cp0x/pi-uniswap-interface"
+cd "$(dirname "$0")"
 
-# Одна платформа за раз: параллельная сборка amd64+arm64 удваивает нагрузку и под
-# эмуляцией фактически подвешивает билд. --load кладёт образ в локальный docker
-# (для single-platform это работает даже под эмуляцией); PUSH=1 — пушит в registry.
-OUTPUT="--load"
-if [ "${PUSH:-0}" = "1" ]; then
-    OUTPUT="--push"
-fi
+# Repository name: from GitHub Actions, else from the origin remote, else the folder name.
+REPO="${GITHUB_REPOSITORY:-$(git remote get-url origin 2>/dev/null || true)}"
+REPO="${REPO%.git}"
+REPO="${REPO##*/}"
+REPO="${REPO##*:}"
+[ -n "$REPO" ] || REPO="$(basename "$PWD")"
+REPO="$(printf '%s' "$REPO" | tr '[:upper:]' '[:lower:]')"
 
-echo "Building $IMAGE:$VERSION for $PLATFORM ($OUTPUT)..."
+# Docker Hub image: cp0x/<repository>, except for images that were named differently before.
+case "$REPO" in
+    pi-cp0x-com)              DEFAULT_IMAGE="cp0x/pi-main" ;;
+    pi-restricted-interfaces) DEFAULT_IMAGE="cp0x/pi-restricted-interface" ;;
+    pi-spark-fi-interface)    DEFAULT_IMAGE="cp0x/pi-sparkfi-interface" ;;
+    pi-tornado-cash)          DEFAULT_IMAGE="cp0x/pi-tornadomini-interface" ;;
+    *)                        DEFAULT_IMAGE="cp0x/$REPO" ;;
+esac
 
-if [ "$PLATFORM" = "linux/amd64" ] && [ "$(uname -m)" = "arm64" ]; then
-    echo "⚠️  amd64 на Apple Silicon собирается через QEMU-эмуляцию — это медленно (десятки минут)."
-    echo "    Для реальной скорости собирай на самом amd64-сервере или в CI с amd64-раннером."
-fi
+IMAGE="${IMAGE:-$DEFAULT_IMAGE}"
+PLATFORMS="${PLATFORMS:-linux/amd64,linux/arm64}"
+
+TAG_ARGS=(-t "$IMAGE:$VERSION")
+for tag in ${EXTRA_TAGS:-}; do
+    TAG_ARGS+=(-t "$IMAGE:$tag")
+done
+
+# shellcheck disable=SC2206 # intentional word splitting of extra args
+EXTRA_ARGS=(${EXTRA_BUILD_ARGS:-})
+
+echo "Building $IMAGE:$VERSION (${EXTRA_TAGS:-no extra tags}) for $PLATFORMS..."
 
 docker buildx build \
-  --platform "$PLATFORM" \
-  --build-arg VITE_APP_BASE_NAME=/ \
-  -t "$IMAGE:$VERSION" \
+  --platform "$PLATFORMS" \
+  "${TAG_ARGS[@]}" \
+  ${EXTRA_ARGS[@]+"${EXTRA_ARGS[@]}"} \
   --push \
   .
 
-if [ "${PUSH:-0}" = "1" ]; then
-    echo "✅ Собрано и запушено: $IMAGE:$VERSION"
-else
-    echo "✅ Собрано и загружено в локальный docker: $IMAGE:$VERSION"
-fi
+echo "✅ Successfully built and pushed $IMAGE:$VERSION"

@@ -1,0 +1,28 @@
+# Хостовый node_modules (1.2 GB, собран под macOS/arm64) — ставится заново внутри образа
+node_modules
+
+# Артефакты сборки и тестов
+build
+coverage
+cypress/videos
+cypress/screenshots
+
+# VCS и мусор
+.git
+.gitignore
+.DS_Store
+
+# Логи
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Docker-файлы не нужны внутри образа
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# .env НЕ игнорируем — CRA инлайнит REACT_APP_* на этапе build
+# ...а локальные .env.local (с ключами) — игнорируем, их в образ класть нельзя
+.env.local
+.env.*.local

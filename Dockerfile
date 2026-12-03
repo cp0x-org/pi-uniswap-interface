@@ -1,4 +1,6 @@
-FROM node:14 AS build
+# The bundle is static JS, the same for every platform: build it once, natively,
+# instead of a second webpack build of node 14 under QEMU for arm64.
+FROM --platform=$BUILDPLATFORM node:14 AS build
 WORKDIR /app
 
 # Node 14 по умолчанию даёт ~2 GB heap — минификации большого бандла webpack этого мало
@@ -14,12 +16,14 @@ COPY . .
 RUN yarn install --frozen-lockfile
 RUN yarn build
 
-FROM node:14-alpine
+# The runner only serves the static build, so it does not need node 14. An unpinned
+# `yarn global add serve` on node 14 broke once serve's deps required node >= 16.
+FROM node:22-alpine
 WORKDIR /app
 
-COPY --from=build /app/build ./build
+RUN npm install -g serve@14.2.8
 
-RUN yarn global add serve
+COPY --from=build /app/build ./build
 
 EXPOSE 3000
 
